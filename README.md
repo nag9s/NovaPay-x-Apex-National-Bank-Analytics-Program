@@ -54,6 +54,8 @@ Google Drive Program Folder: **[NovaPay x Apex National Bank - Analytics Program
 
 * **[`Master_Instructor_Binder_Mod1_Mod7.docx`](./Master_Instructor_Binder_Mod1_Mod7.docx)** — Full 16-hour run-of-show, anchor metrics, and 4-notebook-per-module delivery workflow.
 * **[`Master_Coursebook_Ch0_Ch7_Unified.docx`](./Master_Coursebook_Ch0_Ch7_Unified.docx)** — Unified learner textbook covering Modules 1–7.
-* **[`Phase1_Module1_Facilitator_Playbook.docx`](./Phase1_Module1_Facilitator_Playbook.docx)** & **[`Phase2_Module2_Facilitator_Playbook.docx`](./Phase2_Module2_Facilitator_Playbook.docx)** — Classroom scripts with Pre-Read and `Practice_Notebooks/` facilitation cues.
+* **Module 1–7 Facilitator Playbooks (`SAY / SHOW / ASK` Scripts & Pacing):**
+  * [`Phase1_Module1_Facilitator_Playbook.docx`](./Phase1_Module1_Facilitator_Playbook.docx) | [`Phase2_Module2_Facilitator_Playbook.docx`](./Phase2_Module2_Facilitator_Playbook.docx) | [`Phase3_Module3_Facilitator_Playbook.docx`](./Phase3_Module3_Facilitator_Playbook.docx) | [`Phase4_Module4_Facilitator_Playbook.docx`](./Phase4_Module4_Facilitator_Playbook.docx)
+  * [`Phase5_Module5_Facilitator_Playbook.docx`](./Phase5_Module5_Facilitator_Playbook.docx) | [`Phase6_Module6_Facilitator_Playbook.docx`](./Phase6_Module6_Facilitator_Playbook.docx) | [`Phase7_Module7_Facilitator_Playbook.docx`](./Phase7_Module7_Facilitator_Playbook.docx)
 * **[`Mod7_Capstone_Brief_Rubric.docx`](./Mod7_Capstone_Brief_Rubric.docx)** & **[`Onboarding_Troubleshooting_Kit.docx`](./Onboarding_Troubleshooting_Kit.docx)** — Evaluation rubric and Colab/JupyterLite IT fallback kit.
 * **[`SLIDES_URLS.md`](./SLIDES_URLS.md)** — Canonical index of all Google Slides URLs and Drive IDs.
