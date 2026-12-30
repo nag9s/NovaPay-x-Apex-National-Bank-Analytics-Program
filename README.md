@@ -63,3 +63,20 @@ Both GitHub and [Google Drive](https://drive.google.com/drive/folders/1KfJunVVWa
   * [`Phase5_Module5_Facilitator_Playbook.docx`](./05_Mod5_Spend_Forecasting_Regression/Phase5_Module5_Facilitator_Playbook.docx) | [`Phase6_Module6_Facilitator_Playbook.docx`](./06_Mod6_Default_Risk_Classification/Phase6_Module6_Facilitator_Playbook.docx) | [`Phase7_Module7_Facilitator_Playbook.docx`](./07_Mod7_Cardholder_Segmentation/Phase7_Module7_Facilitator_Playbook.docx)
 * **Certification & Ops Kit:** [`29Q_Certification_Bank.docx`](./08_Certification_And_Capstone/29Q_Certification_Bank.docx) ([LMS CSV](./08_Certification_And_Capstone/29Q_Certification_Bank_LMS.csv) | [LMS XLSX](./08_Certification_And_Capstone/29Q_Certification_Bank_LMS.xlsx)) • [`Mod7_Capstone_Brief_Rubric.docx`](./08_Certification_And_Capstone/Mod7_Capstone_Brief_Rubric.docx) • [`Onboarding_Troubleshooting_Kit.docx`](./00_Masters_And_Onboarding/Onboarding_Troubleshooting_Kit.docx)
 * **[`SLIDES_URLS.md`](./SLIDES_URLS.md)** — Canonical index of all Google Slides URLs and Drive IDs.
+
+---
+
+## Instructor Notebook Speaker Notes (`8` Print Guides + `150` Collapsed In-Notebook Drawers)
+
+Every `.ipynb` notebook in the curriculum (`7` Pre-Read + `7` Main NovaPay Labs + `7` CrestPay Practice + `7` CrestPay Solutions) now contains **collapsed HTML `<details>` speaker/coaching drawers** embedded directly above each code cell (preserving exact cell indices), backed by `8` second-screen / printable Word companion manuals:
+
+| Module / Track | Local `.docx` Guide | Google Drive Mirror |
+| :--- | :--- | :--- |
+| Mod 1 (`PreRead` + `01_Intro`) | [`Mod1_Notebook_Speaker_Notes.docx`](./01_Mod1_Foundations_And_Economics/Mod1_Notebook_Speaker_Notes.docx) | [Drive File](https://drive.google.com/file/d/1rTBWozjjmNN4JzyqRfjwbmk3BSjsOpUq/view) |
+| Mod 2 (`PreRead` + `02_Python`) | [`Mod2_Notebook_Speaker_Notes.docx`](./02_Mod2_Python_NumPy_Pandas_Viz/Mod2_Notebook_Speaker_Notes.docx) | [Drive File](https://drive.google.com/file/d/1jCFDoNBsFnLHuLuOCs9DnSivSQsjNmdG/view) |
+| Mod 3 (`PreRead` + `03_Stats`) | [`Mod3_Notebook_Speaker_Notes.docx`](./03_Mod3_Descriptive_Stats_Portfolio/Mod3_Notebook_Speaker_Notes.docx) | [Drive File](https://drive.google.com/file/d/1Ztjw-wPvhGslHT9IGyF_JYwQXYJ96Wzj/view) |
+| Mod 4 (`PreRead` + `04_EDA`) | [`Mod4_Notebook_Speaker_Notes.docx`](./04_Mod4_Diagnostic_EDA_FeatureEng/Mod4_Notebook_Speaker_Notes.docx) | [Drive File](https://drive.google.com/file/d/1_npiBHPzBnCFbpZDFGpgGLFO-cE4z9_3/view) |
+| Mod 5 (`PreRead` + `05_Spend`) | [`Mod5_Notebook_Speaker_Notes.docx`](./05_Mod5_Spend_Forecasting_Regression/Mod5_Notebook_Speaker_Notes.docx) | [Drive File](https://drive.google.com/file/d/112qUdvoy-26mXnLBX27sDpIav1iAyB-5/view) |
+| Mod 6 (`PreRead` + `06_Default`) | [`Mod6_Notebook_Speaker_Notes.docx`](./06_Mod6_Default_Risk_Classification/Mod6_Notebook_Speaker_Notes.docx) | [Drive File](https://drive.google.com/file/d/1_h1U5h438fVDSuTjoaG-dfzPI4JeWBqI/view) |
+| Mod 7 (`PreRead` + `07_Cardholder`) | [`Mod7_Notebook_Speaker_Notes.docx`](./07_Mod7_Cardholder_Segmentation/Mod7_Notebook_Speaker_Notes.docx) | [Drive File](https://drive.google.com/file/d/1fCY8wniYuquZtQX-oEv42NaHORhF0Z_L/view) |
+| CrestPay `01–07` (`Practice` + `Solutions`) | [`CrestPay_Notebooks_Speaker_Notes.docx`](./09_Practice_And_Solutions_CrestPay/CrestPay_Notebooks_Speaker_Notes.docx) | [Drive File](https://drive.google.com/file/d/1MHZ2-G48HUta6kVH8YWyN2qW8uOnBmr6/view) |
