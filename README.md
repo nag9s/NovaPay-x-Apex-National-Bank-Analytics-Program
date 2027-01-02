@@ -67,9 +67,9 @@ Both GitHub and [Google Drive](https://drive.google.com/drive/folders/1KfJunVVWa
 
 ---
 
-## Instructor Notebook Speaker Notes (`8` Print Guides + `150` Collapsed In-Notebook Drawers)
+## Instructor Notebook Speaker Notes (`8` Print Guides + `155` `1-to-1` Collapsed Drawers)
 
-Every `.ipynb` notebook in the curriculum (`7` Pre-Read + `7` Main NovaPay Labs + `7` CrestPay Practice + `7` CrestPay Solutions) contains **collapsed HTML `<details>` speaker drawers** embedded directly above each code cell (preserving exact cell indices). Following the program's **Zero-Commentary + Reference Tables** standard, every entry provides a pure first-person read-aloud script (`0` stage cues or facilitator commentary) paired directly with a 3-column reference table (`Code Statement / Metric` | `What It Executes / Output` | `Why Chosen & Common Pitfalls`) including the structured `Executed Output Summary` row:
+Every `.ipynb` notebook in the curriculum (`7` Pre-Read + `7` Main NovaPay Labs + `7` CrestPay Practice + `7` CrestPay Solutions — including the expanded `11`-step Pandas Getting Started `00_PreRead_Mod2`) contains **collapsed HTML `<details>` speaker drawers** mapped **strictly `1-to-1` directly above each code cell** (`Step X (Cell Y)` headers preserving slide cross-references). Following the program's **Zero-Commentary + Parameter/Graph Reference Tables** standard, every entry provides a pure first-person read-aloud script (`0` stage cues or facilitator commentary) paired directly with a 3-column reference table (`Code Statement & Key Parameters` | `What It Executes / Arguments Explained` | `Output / Graph Interpretation & Watchouts`), structured `Executed Output Summary` and **`Graph / Visual Interpretation`** rows across all `31` visual cells, and full un-truncated code panels in all `8` Word manuals:
 
 | Module / Track | Local `.docx` Guide | Google Drive Mirror |
 | :--- | :--- | :--- |

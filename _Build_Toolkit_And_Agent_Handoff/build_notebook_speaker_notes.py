@@ -48,25 +48,26 @@ def clean_prose_for_docx(text: str) -> str:
     return s
 
 
-def render_html_drawer(note: dict) -> str:
+def render_html_drawer(note: dict, step_no: int | None = None) -> str:
     """Render one collapsed HTML <details> block (NO markdown # headers!)."""
     is_prac = bool(note.get("is_practice", False))
     cidx = note["code_idx"]
     title = html.escape(note["title"], quote=False)
     timing = html.escape(note["timing"], quote=False)
+    cell_tag = f"Step {step_no} (Cell {cidx})" if step_no is not None else f"Cell {cidx}"
 
     if is_prac:
         border_col = "#D97706"
         bg_col = "#FFFBEB"
-        summary_label = f"🎯 Read-Aloud Coaching Notes &amp; Table — Cell {cidx}: {title} (No Spoilers) · {timing}"
+        summary_label = f"🎯 Read-Aloud Coaching Notes &amp; Table — {cell_tag}: {title} (No Spoilers) · {timing}"
         spoken_lbl = "Read-Aloud Coaching Notes (No Spoilers)"
-        stmt_hdr = ["Construct / Parameter Hint", "Concept Purpose", "Sanity Target &amp; Common Slip"]
+        stmt_hdr = ["Construct &amp; Parameter Hint", "Concept &amp; Arguments Purpose", "Sanity Target &amp; Common Slip"]
     else:
         border_col = "#1A1F71"
         bg_col = "#F8FAFC"
-        summary_label = f"🎙️ Read-Aloud Speaker Notes &amp; Table — Cell {cidx}: {title} ({timing})"
+        summary_label = f"🎙️ Read-Aloud Speaker Notes &amp; Table — {cell_tag}: {title} ({timing})"
         spoken_lbl = "Read-Aloud Speaker Notes"
-        stmt_hdr = ["Code Statement / Metric", "What It Executes / Output", "Why Chosen &amp; Watchouts"]
+        stmt_hdr = ["Code Statement &amp; Key Parameters", "What It Executes / Arguments Explained", "Output / Graph Interpretation &amp; Watchouts"]
 
     spoken_paras = [p.strip() for p in re.split(r"\n\s*\n", note["spoken"].strip()) if p.strip()]
     spoken_html_inner = "".join(f"<p style='margin:6px 0;'>{md_inline_to_html(p)}</p>" for p in spoken_paras)
@@ -89,6 +90,14 @@ def render_html_drawer(note: dict) -> str:
         f"<td style='border:1px solid #cbd5e1;padding:6px;vertical-align:top;width:36%;'>{out_row_note}</td>"
         "</tr>"
     )
+    if note.get("diagram_interp"):
+        rows_html.append(
+            "<tr style='background:#f1f5f9;'>"
+            "<td style='border:1px solid #cbd5e1;padding:6px;vertical-align:top;width:30%;'><b>Graph / Visual Interpretation</b></td>"
+            f"<td style='border:1px solid #cbd5e1;padding:6px;vertical-align:top;width:34%;'>{md_inline_to_html(note['diagram_interp'])}</td>"
+            "<td style='border:1px solid #cbd5e1;padding:6px;vertical-align:top;width:36%;'>Panel axes, visual proof &amp; pattern reading</td>"
+            "</tr>"
+        )
 
     block = (
         f"<details style='margin-top:10px;border:1px solid #cbd5e1;border-left:4px solid {border_col};"
@@ -130,26 +139,31 @@ def inject_notes_into_notebooks():
                     flags=re.S,
                 ).rstrip()
 
-        # Group by target_md_idx preserving ascending code_idx order
+        # Group by target_md_idx preserving ascending code_idx order & compute logical Code Step 1..N
+        notes_sorted = sorted(notes, key=lambda x: x["code_idx"])
+        step_map = {e["code_idx"]: step_i for step_i, e in enumerate(notes_sorted, 1)}
         by_md = {}
-        for entry in notes:
+        for entry in notes_sorted:
+            assert entry["target_md_idx"] == entry["code_idx"] - 1, (
+                f"{rel} C{entry['code_idx']} not 1-to-1 adjacent with MD C{entry['target_md_idx']}"
+            )
             by_md.setdefault(entry["target_md_idx"], []).append(entry)
 
         orig_len = len(nb.cells)
         for md_idx, entries in sorted(by_md.items()):
             assert nb.cells[md_idx].cell_type == "markdown", f"{rel} C{md_idx} is not markdown!"
-            drawers_html = "\n\n".join(render_html_drawer(e) for e in entries)
+            drawers_html = "\n\n".join(render_html_drawer(e, step_no=step_map[e["code_idx"]]) for e in entries)
             total_drawers += len(entries)
             base_src = nb.cells[md_idx].source.rstrip()
             nb.cells[md_idx].source = f"{base_src}\n\n{START_TAG}\n{drawers_html}\n{END_TAG}"
 
         assert len(nb.cells) == orig_len, f"Cell count mutated in {rel}!"
         nbformat.write(nb, path)
-    print(f"Injected {total_drawers} collapsed <details> note drawers across {len(ALL_NOTES)} notebooks (zero cell shifts).")
+    print(f"Injected {total_drawers} 1-to-1 collapsed <details> note drawers across {len(ALL_NOTES)} notebooks (zero cell shifts).")
 
 
 def add_code_box_docx(doc: Document, title: str, code_text: str):
-    """Render a compact shaded monospace code panel inside Word."""
+    """Render a compact shaded monospace code panel inside Word (zero truncation on analytics code)."""
     # Trim verbose identical setup generator definitions so code boxes stay crisp & focused
     lines = code_text.splitlines()
     compact_lines = []
@@ -164,8 +178,6 @@ def add_code_box_docx(doc: Document, title: str, code_text: str):
         elif not skip_loader:
             compact_lines.append(line)
     clean_code = "\n".join(compact_lines).strip()
-    if len(clean_code) > 2600:
-        clean_code = clean_code[:2550] + "\n# ... [remainder truncated cleanly for print pacing]"
 
     tbl = doc.add_table(rows=1, cols=1)
     cell = tbl.cell(0, 0)
@@ -297,21 +309,26 @@ def append_notebook_to_docx(doc: Document, rel: str, notes: list, is_crestpay_do
     )
 
     # Overview index table for quick classroom jumping
-    ov_rows = [[f"Cell {n['code_idx']}", n["title"], n["timing"], "Yes (Plot Attached)" if n["plot_file"] else "Console / Data"] for n in notes]
+    notes_sorted = sorted(notes, key=lambda x: x["code_idx"])
+    ov_rows = [
+        [f"Step {s_no} (Cell {n['code_idx']})", n["title"], n["timing"], "Yes (Plot Attached)" if n["plot_file"] else "Console / Data"]
+        for s_no, n in enumerate(notes_sorted, 1)
+    ]
     dt.add_styled_table(
         doc,
-        ["Notebook Cell", "Topic / Analytical Construct", "Pacing", "Artifact Type"],
+        ["Code Step (Cell)", "Topic / Analytical Construct", "Pacing", "Artifact Type"],
         ov_rows,
-        col_widths=[1.05, 3.25, 1.35, 1.35],
+        col_widths=[1.20, 3.10, 1.35, 1.35],
         font_size=8.5,
     )
 
-    for n in notes:
+    for s_no, n in enumerate(notes_sorted, 1):
         cidx = n["code_idx"]
         code_src = nb.cells[cidx].source
-        dt.add_section_heading(doc, f"Cell {cidx}: {n['title']}  [{n['timing']}]", space_before=12, space_after=4, size=12.0)
+        cell_tag = f"Step {s_no} (Cell {cidx})"
+        dt.add_section_heading(doc, f"{cell_tag}: {n['title']}  [{n['timing']}]", space_before=12, space_after=4, size=12.0)
 
-        code_label = "Starter Exercise Stub (Student Cell — Keep Spoilers Hidden)" if n.get("is_practice") else f"Executed Code Cell {cidx}"
+        code_label = f"Starter Exercise Stub — {cell_tag} (Keep Spoilers Hidden)" if n.get("is_practice") else f"Executed Code — {cell_tag}"
         add_code_box_docx(doc, code_label, code_src)
 
         add_spoken_script_box_docx(
@@ -331,16 +348,24 @@ def append_notebook_to_docx(doc: Document, rel: str, notes: list, is_crestpay_do
                 "Target validation threshold (no spoilers)" if n.get("is_practice") else "Reconciled seed=42 output benchmark",
             ]
         )
+        if n.get("diagram_interp"):
+            stmt_rows.append(
+                [
+                    "Graph / Visual Interpretation",
+                    clean_prose_for_docx(n["diagram_interp"]),
+                    "Panel axes, visual proof & pattern reading",
+                ]
+            )
         tbl_hdr = (
-            ["Construct / Parameter Hint", "Concept Purpose", "Sanity Target & Common Slip"]
+            ["Construct & Parameter Hint", "Concept & Arguments Purpose", "Sanity Target & Common Slip"]
             if n.get("is_practice")
-            else ["Code Statement / Metric", "What It Executes / Output", "Why Chosen & Common Pitfalls"]
+            else ["Code Statement & Key Parameters", "What It Executes / Arguments Explained", "Output / Graph Interpretation & Watchouts"]
         )
         dt.add_styled_table(doc, tbl_hdr, stmt_rows, col_widths=[2.05, 2.35, 2.60], font_size=8.4)
 
         if n.get("plot_file"):
             plot_path = f"{PLOTS_DIR}/{n['plot_file']}"
-            dt.add_figure(doc, plot_path, f"Figure — Executed Plot from {fname} (Cell {cidx})", width_in=6.55)
+            dt.add_figure(doc, plot_path, f"Figure — Executed Plot from {fname} ({cell_tag})", width_in=6.55)
 
 
 def build_word_manuals():

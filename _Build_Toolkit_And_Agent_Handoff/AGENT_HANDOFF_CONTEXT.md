@@ -41,7 +41,7 @@
 | `Mod7_50Slides` | `1NCPQwZWeslgEc9XhUjXBWNHP9p9K65_HcadhPk66be0` | https://docs.google.com/presentation/d/1NCPQwZWeslgEc9XhUjXBWNHP9p9K65_HcadhPk66be0/edit |
 
 ### Word Notebook Speaker Notes Companions (`drive_speaker_notes_ids.json`)
-- **Notebook Manuals (with embedded plot PNGs & structured 3-col code/output tables):**
+- **Notebook Manuals (un-truncated code panels, embedded plot PNGs & structured `Step X (Cell Y)` parameter/output/`Graph / Visual Interpretation` tables across `155` `1-to-1` cells):**
   - `Mod1_Notebook_Speaker_Notes.docx`: `1rTBWozjjmNN4JzyqRfjwbmk3BSjsOpUq`
   - `Mod2_Notebook_Speaker_Notes.docx`: `1jCFDoNBsFnLHuLuOCs9DnSivSQsjNmdG`
   - `Mod3_Notebook_Speaker_Notes.docx`: `1Ztjw-wPvhGslHT9IGyF_JYwQXYJ96Wzj`
@@ -143,3 +143,8 @@ cp -r /home/antigravity/nag9s/NovaPay-x-Apex-National-Bank-Analytics-Program/_Bu
 - **Verification & Sync:** Updated `README.md`, `00_START_HERE_Program_Roadmap.md`, `final_end_to_end_audit.py`, `AGENT_HANDOFF_CONTEXT.md`, and `NEXT_AGENT_PROMPT.md`; verified `0` errors across `final_end_to_end_audit.py`, `validate_repo_links.py`, and inline `.pptx` presenter notes checks, then synced `_Build_Toolkit_And_Agent_Handoff` to Google Drive and pushed to `origin/main`.
 
 
+
+### Latest Session Snapshot (2027-01-02 — Mod 2 Pre-Read 11-Step Progression, 1-to-1 Cell Alignment & Parameter/Graph Notes)
+- **Mod 2 Pre-Read Expansion (`expand_mod2_preread.py`):** Expanded [`00_PreRead_Mod2_NumPy_Pandas_Visualization_Constructs.ipynb`](./../02_Mod2_Python_NumPy_Pandas_Viz/00_PreRead_Mod2_NumPy_Pandas_Visualization_Constructs.ipynb) from `6` dense cells into **`11` paced steps** modeled on the official Pandas Getting Started tutorials using purely in-memory `NovaPay × Apex` + `Scores` datasets (`0` CSV files) and instant top-3 / shape quick wins at every step, culminating in Step 11 (`C22`) `preread2_viz_grammar.png` (`2×2` Pandas `.plot()` + Seaborn).
+- **1-to-1 Cell Alignment & Stage Quick-Win Checkpoints (`align_cells_and_checkpoints.py`):** Inserted `13` dedicated Markdown anchors (`01_Intro`, `02_Python`, `03_Descriptive`, `05_Spend`, `06_Default`) so all **`155 / 155` code cells across `28` notebooks** align strictly `1-to-1` (`target_md_idx == code_idx - 1`) with `Step X (Cell Y)` headers matching existing slide references; added Stage Quick-Win checkpoints across executable Setup/split cells (`CrestPay Practice` `# TODO` blocks untouched); re-executed all `21` runnable notebooks cleanly (`exit 0`, `31` plot PNGs verified).
+- **Parameter, Output & Visual Interpretation Upgrades (`upgrade_speaker_notes_lib.py`, `build_notebook_speaker_notes.py`):** Restored **`Graph / Visual Interpretation`** (`diagram_interp`) rows across all `31` chart cells in both `<details>` drawers and `.docx` manuals; upgraded column headers to `Code Statement & Key Parameters | What It Executes / Arguments Explained | Output / Graph Interpretation & Watchouts`; enriched all `41` previously 1-row entries across `Mod1–7` & `CrestPay 01–07` to `2–4` detailed parameter/output rows (`0` cues on `clean_speaker_notes_lib.py`); removed the `2,600`-char code truncation limit across all `8` `*Notebook_Speaker_Notes.docx` guides.

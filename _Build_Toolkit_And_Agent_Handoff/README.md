@@ -13,7 +13,7 @@ This folder contains the **complete Python production source project** used to a
 4. Always run `/home/antigravity/.venv/bin/python /home/antigravity/work/final_end_to_end_audit.py` and `/home/antigravity/.venv/bin/python /home/antigravity/work/validate_repo_links.py` before committing or syncing to Drive.
 
 ## Contents
-- `speaker_notes_lib/` — Structured speaker-note modules (`150` notebook cells across `28` notebooks) driving HTML `<details>` drawers + `8` Word companion manuals (`build_notebook_speaker_notes.py`, `sync_notes_to_drive.py`).
+- `speaker_notes_lib/` — Structured `1-to-1` speaker-note modules (`155` notebook cells across `28` notebooks with parameter/argument/interpretation tables and `Graph / Visual Interpretation` rows for all `31` plots) driving HTML `<details>` drawers + `8` un-truncated Word companion manuals (`build_notebook_speaker_notes.py`, `upgrade_speaker_notes_lib.py`, `expand_mod2_preread.py`, `align_cells_and_checkpoints.py`, `sync_notes_to_drive.py`).
 - `mod1_notes.py` – `mod7_notes.py` — Pure 4-paragraph verbatim read-aloud speaker notes for all `350` Google Slides (`update_gslides_final.py`, `export_all_7_decks.py`, `verify_gslides_deck.py`).
 - `mod1_slides_*.py` – `mod7_slides_*.py` + `pptx_theme.py` — Deck slide specifications and PowerPoint theme helpers.
 - `generate_master_charts.py`, `generate_mod1_charts.py` – `generate_mod7_charts.py`, `charts_mod1..7/`, `charts_master_fixed/`, `charts_p12/` — Reproducible high-DPI chart generators and source PNGs.
