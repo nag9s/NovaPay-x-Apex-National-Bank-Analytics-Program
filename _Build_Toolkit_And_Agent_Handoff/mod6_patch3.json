@@ -1,0 +1,96 @@
+{
+  "requests": [
+    {
+      "replaceAllText": {
+        "containsText": {
+          "text": "29.2",
+          "matchCase": true
+        },
+        "replaceText": "31.2",
+        "pageObjectIds": [
+          "p16",
+          "p16:notes",
+          "p17",
+          "p17:notes",
+          "p19",
+          "p19:notes",
+          "p24",
+          "p24:notes",
+          "p26",
+          "p26:notes",
+          "p29",
+          "p29:notes",
+          "p30",
+          "p30:notes",
+          "p41",
+          "p41:notes",
+          "p50",
+          "p50:notes"
+        ]
+      }
+    },
+    {
+      "replaceAllText": {
+        "containsText": {
+          "text": "4.4 points",
+          "matchCase": true
+        },
+        "replaceText": "2.4 points",
+        "pageObjectIds": [
+          "p17",
+          "p17:notes",
+          "p30",
+          "p30:notes"
+        ]
+      }
+    },
+    {
+      "replaceAllText": {
+        "containsText": {
+          "text": "max_depth=8",
+          "matchCase": true
+        },
+        "replaceText": "max_depth=6",
+        "pageObjectIds": [
+          "p16",
+          "p16:notes",
+          "p17",
+          "p17:notes",
+          "p19",
+          "p19:notes",
+          "p24",
+          "p24:notes",
+          "p26",
+          "p26:notes",
+          "p29",
+          "p29:notes",
+          "p30",
+          "p30:notes",
+          "p41",
+          "p41:notes",
+          "p50",
+          "p50:notes"
+        ]
+      }
+    },
+    {
+      "replaceAllText": {
+        "containsText": {
+          "text": "65.0%",
+          "matchCase": true
+        },
+        "replaceText": "63.2%",
+        "pageObjectIds": [
+          "p16",
+          "p16:notes",
+          "p17",
+          "p17:notes",
+          "p30",
+          "p30:notes",
+          "p50",
+          "p50:notes"
+        ]
+      }
+    }
+  ]
+}

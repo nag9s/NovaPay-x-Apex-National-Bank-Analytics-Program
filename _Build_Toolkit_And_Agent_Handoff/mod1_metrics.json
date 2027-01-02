@@ -1,0 +1,185 @@
+{
+  "n_accounts": 1000,
+  "n_cols_ch": 16,
+  "n_rows_bu": 1000,
+  "n_cols_bu": 6,
+  "n_nans_bu": 9,
+  "n_txns": 6000,
+  "n_cols_tx": 7,
+  "n_unique_tx_cust": 996,
+  "dormant_ids": [
+    "APEX-10168",
+    "APEX-10187",
+    "APEX-10444",
+    "APEX-10853"
+  ],
+  "n_months": 24,
+  "total_qtr_spend": 3850911.53,
+  "avg_qtr_spend": 3850.91,
+  "median_qtr_spend": 2963.57,
+  "interchange_rate": 0.0185,
+  "interchange_pool": 71241.86,
+  "avg_util": 35.48,
+  "good_count": 692,
+  "bad_count": 308,
+  "good_rate": 69.2,
+  "bad_rate": 30.8,
+  "cross_border_txn_pct": 14.22,
+  "auth_channels": {
+    "Contactless": 47.33,
+    "E-Com Token": 30.85,
+    "Chip": 21.82
+  },
+  "merchant_cats": {
+    "Groceries": {
+      "count": 1511,
+      "sum": 131573.26,
+      "mean": 87.08
+    },
+    "Dining": {
+      "count": 1341,
+      "sum": 117365.86,
+      "mean": 87.52
+    },
+    "E-Commerce": {
+      "count": 1326,
+      "sum": 111008.96,
+      "mean": 83.72
+    },
+    "Travel & Airlines": {
+      "count": 835,
+      "sum": 75098.47,
+      "mean": 89.94
+    },
+    "Fuel": {
+      "count": 646,
+      "sum": 60991.42,
+      "mean": 94.41
+    },
+    "Luxury Retail": {
+      "count": 341,
+      "sum": 30367.79,
+      "mean": 89.06
+    }
+  },
+  "mp_jan25_spend": 3159521.33,
+  "mp_dec26_spend": 4253795.89,
+  "mp_jan25_interchange": 58451.14,
+  "mp_dec26_interchange": 78695.22,
+  "mp_24m_total_spend": 88693266.63,
+  "mp_24m_total_interchange": 1640825.43,
+  "mp_growth_pct": 34.63,
+  "r_prev_next_all": 0.7656,
+  "r_prev_next_core": 0.9718,
+  "core_slope_intercept": [
+    1.1474,
+    947.9984
+  ],
+  "n_outliers_gt16k": 10,
+  "outlier_min_max": [
+    20386.3,
+    30335.3
+  ],
+  "true_personas": {
+    "Affluent Global Traveler": {
+      "n": 218,
+      "avg_spend": 8561.88,
+      "util": 19.4,
+      "def_rate": 7.34
+    },
+    "Dormant / Low-Engagement": {
+      "n": 197,
+      "avg_spend": 646.02,
+      "util": 6.12,
+      "def_rate": 11.68
+    },
+    "Everyday Prime Transactor": {
+      "n": 327,
+      "avg_spend": 3545.25,
+      "util": 30.33,
+      "def_rate": 23.55
+    },
+    "High-Utilization Revolver": {
+      "n": 258,
+      "avg_spend": 2704.88,
+      "util": 78.01,
+      "def_rate": 74.42
+    }
+  },
+  "tiers": {
+    "Visa Classic": {
+      "accounts": 278,
+      "pct_accounts": 27.8,
+      "avg_spend": 1563.82,
+      "total_spend": 434742.52,
+      "pct_spend": 11.3,
+      "avg_util": 40.31,
+      "default_rate": 40.29,
+      "interchange_pool": 8042.74,
+      "avg_limit": 6953.24,
+      "avg_income_k": 60.24,
+      "bad_count": 112
+    },
+    "Visa Platinum": {
+      "accounts": 332,
+      "pct_accounts": 33.2,
+      "avg_spend": 2893.51,
+      "total_spend": 960645.44,
+      "pct_spend": 24.9,
+      "avg_util": 44.77,
+      "default_rate": 41.57,
+      "interchange_pool": 17771.94,
+      "avg_limit": 8782.53,
+      "avg_income_k": 66.3,
+      "bad_count": 138
+    },
+    "Visa Signature": {
+      "accounts": 230,
+      "pct_accounts": 23.0,
+      "avg_spend": 4735.38,
+      "total_spend": 1089137.84,
+      "pct_spend": 28.3,
+      "avg_util": 27.41,
+      "default_rate": 20.43,
+      "interchange_pool": 20149.05,
+      "avg_limit": 15795.22,
+      "avg_income_k": 96.15,
+      "bad_count": 47
+    },
+    "Visa Infinite": {
+      "accounts": 160,
+      "pct_accounts": 16.0,
+      "avg_spend": 8539.91,
+      "total_spend": 1366385.73,
+      "pct_spend": 35.5,
+      "avg_util": 19.41,
+      "default_rate": 6.87,
+      "interchange_pool": 25278.14,
+      "avg_limit": 28427.5,
+      "avg_income_k": 149.07,
+      "bad_count": 11
+    }
+  },
+  "credit_history": {
+    "A30": {
+      "n": 34,
+      "good_pct": 44.12
+    },
+    "A31": {
+      "n": 47,
+      "good_pct": 55.32
+    },
+    "A32": {
+      "n": 521,
+      "good_pct": 66.6
+    },
+    "A33": {
+      "n": 93,
+      "good_pct": 61.29
+    },
+    "A34": {
+      "n": 305,
+      "good_pct": 80.98
+    }
+  }
+}

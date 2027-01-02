@@ -1,0 +1,126 @@
+{
+  "s25_m": [
+    3.1595,
+    3.1725,
+    3.3051,
+    3.4653,
+    3.4334,
+    3.3811,
+    3.3681,
+    3.4221,
+    3.4136,
+    3.4015,
+    3.4453,
+    3.6353
+  ],
+  "s26_m": [
+    3.6925,
+    3.9575,
+    4.038,
+    4.1452,
+    3.9615,
+    3.9143,
+    3.9641,
+    3.8852,
+    3.9854,
+    4.0758,
+    4.2172,
+    4.2538
+  ],
+  "yoy_pct": [
+    16.87,
+    24.75,
+    22.18,
+    19.62,
+    15.38,
+    15.77,
+    17.7,
+    13.53,
+    16.75,
+    19.83,
+    22.4,
+    17.01
+  ],
+  "yoy_mean": 18.48,
+  "qtr25": [
+    9637086.51,
+    10279815.76,
+    10203826.86,
+    10482137.98
+  ],
+  "qtr26": [
+    11688049.2,
+    12020915.31,
+    11834650.12,
+    12546784.89
+  ],
+  "interchange_min_k": 58.45,
+  "interchange_max_k": 78.7,
+  "active_25_avg": 800.4,
+  "active_26_avg": 842.3,
+  "plat_high_util_n": 79,
+  "plat_total_n": 332,
+  "merge_left_n": 1000,
+  "join_inner_n": 996,
+  "top_inf": [
+    {
+      "customer_id": "APEX-10899",
+      "annual_income_k": 150.27,
+      "prev_quarter_spend": 7110.28,
+      "q1_avg_ticket": 344.8416666666667
+    },
+    {
+      "customer_id": "APEX-10980",
+      "annual_income_k": 120.21,
+      "prev_quarter_spend": 8713.11,
+      "q1_avg_ticket": 273.05333333333334
+    },
+    {
+      "customer_id": "APEX-10449",
+      "annual_income_k": 160.36,
+      "prev_quarter_spend": 9362.56,
+      "q1_avg_ticket": 212.98333333333335
+    }
+  ],
+  "cat_totals": {
+    "Groceries": 131573.26,
+    "Dining": 117365.86,
+    "E-Commerce": 111008.96,
+    "Travel & Airlines": 75098.47,
+    "Fuel": 60991.42,
+    "Luxury Retail": 30367.79
+  },
+  "auth_pct": {
+    "Chip": {
+      "Dining": 22.1,
+      "E-Commerce": 22.2,
+      "Fuel": 23.2,
+      "Groceries": 22.6,
+      "Luxury Retail": 18.5,
+      "Travel & Airlines": 19.6
+    },
+    "Contactless": {
+      "Dining": 47.8,
+      "E-Commerce": 47.3,
+      "Fuel": 45.5,
+      "Groceries": 46.3,
+      "Luxury Retail": 50.7,
+      "Travel & Airlines": 48.5
+    },
+    "E-Com Token": {
+      "Dining": 30.1,
+      "E-Commerce": 30.5,
+      "Fuel": 31.3,
+      "Groceries": 31.1,
+      "Luxury Retail": 30.8,
+      "Travel & Airlines": 31.9
+    }
+  },
+  "top10_outliers_min": 20386.3,
+  "top10_outliers_max": 30335.3,
+  "top10_top1": {
+    "customer_id": "APEX-10642",
+    "card_tier": "Visa Classic",
+    "prev_quarter_spend": 30335.3
+  }
+}

@@ -1,0 +1,1424 @@
+[
+  {
+    "op": "set-default-style",
+    "font_family": "Roboto",
+    "font_size": 10,
+    "text_color": "#202124",
+    "line_spacing": 115
+  },
+  {
+    "op": "heading",
+    "text": "Start Here: Program Roadmap & Navigation Guide",
+    "level": "TITLE",
+    "font_family": "Roboto",
+    "font_size": 20,
+    "bold": true,
+    "text_color": "#1E2761",
+    "space_below": 3
+  },
+  {
+    "op": "rich-text",
+    "font_size": 9.5,
+    "runs": [
+      {
+        "text": "NovaPay \u00d7 Apex Analytics  \u2022  ",
+        "bold": false,
+        "italic": false,
+        "text_color": "#5F6368",
+        "font_family": "Roboto",
+        "font_size": 9.5
+      },
+      {
+        "text": "Baseline: ",
+        "bold": true,
+        "italic": false,
+        "text_color": "#5F6368",
+        "font_family": "Roboto",
+        "font_size": 9.5
+      },
+      {
+        "text": "seed=42  \u2022  ",
+        "bold": false,
+        "italic": false,
+        "text_color": "#5F6368",
+        "font_family": "Roboto",
+        "font_size": 9.5
+      },
+      {
+        "text": "Open Drive Root",
+        "url": "https://drive.google.com/drive/folders/1KfJunVVWa-6wJPAa3RjnKdTtuyodM2sM",
+        "text_color": "#1A73E8",
+        "bold": true,
+        "italic": false,
+        "font_family": "Roboto",
+        "font_size": 9.5
+      },
+      {
+        "text": "  \u2022  ",
+        "bold": false,
+        "italic": false,
+        "text_color": "#5F6368",
+        "font_family": "Roboto",
+        "font_size": 9.5
+      },
+      {
+        "text": "Open GitHub Repo",
+        "url": "https://github.com/nag9s/NovaPay-x-Apex-National-Bank-Analytics-Program",
+        "text_color": "#1A73E8",
+        "bold": true,
+        "italic": false,
+        "font_family": "Roboto",
+        "font_size": 9.5
+      }
+    ]
+  },
+  {
+    "op": "horizontal-rule"
+  },
+  {
+    "op": "heading",
+    "text": "1. Quick Start \u2014 What to Open First",
+    "level": "2",
+    "font_family": "Roboto",
+    "font_size": 14.5,
+    "bold": true,
+    "text_color": "#1E2761",
+    "space_above": 9,
+    "space_below": 3
+  },
+  {
+    "op": "rich-text",
+    "paragraph_bg_color": "#E8F0FE",
+    "font_size": 10,
+    "space_above": 2,
+    "space_below": 3,
+    "runs": [
+      {
+        "text": "Start Rule: ",
+        "bold": true,
+        "italic": false,
+        "text_color": "#1E2761",
+        "font_family": "Roboto",
+        "font_size": 10
+      },
+      {
+        "text": "Before opening individual module folders, start inside ",
+        "bold": false,
+        "italic": false,
+        "text_color": "#202124",
+        "font_family": "Roboto",
+        "font_size": 10
+      },
+      {
+        "text": "00_Masters_And_Onboarding",
+        "url": "https://drive.google.com/drive/folders/1ncwsicwNzsVDHMghc6oBSsYfTl_mnqig",
+        "text_color": "#1A73E8",
+        "bold": true,
+        "italic": false,
+        "font_family": "Roboto",
+        "font_size": 10
+      },
+      {
+        "text": " to confirm Colab/JupyterLite access via the Onboarding Kit and pick your track below.",
+        "bold": false,
+        "italic": false,
+        "text_color": "#202124",
+        "font_family": "Roboto",
+        "font_size": 10
+      }
+    ]
+  },
+  {
+    "op": "append",
+    "text": "This curriculum powers an end-to-end 16-hour applied analytics program built around a 1,000-cardholder Apex National Bank portfolio (seed=42). Rather than teaching algorithms on toy data, every module progresses across CRISP-DM from 1.85% interchange vs. $5,000 charge-off economics through three core C-suite production models (explained mathematically in Section 5 below).",
+    "font_family": "Roboto",
+    "font_size": 10,
+    "text_color": "#202124",
+    "space_above": 3,
+    "space_below": 3
+  },
+  {
+    "op": "rich-text",
+    "bullet_preset": "BULLET_DISC_CIRCLE_SQUARE",
+    "space_above": 2,
+    "space_below": 1,
+    "runs": [
+      {
+        "text": "Learners / Participants",
+        "bold": true,
+        "italic": false,
+        "text_color": "#1E2761",
+        "font_family": "Roboto",
+        "font_size": 10
+      },
+      {
+        "text": ": Complete Day-0 setup in the ",
+        "bold": false,
+        "italic": false,
+        "text_color": "#202124",
+        "font_family": "Roboto",
+        "font_size": 10
+      },
+      {
+        "text": "Onboarding & Troubleshooting Kit",
+        "url": "https://drive.google.com/file/d/15P5IjiCZSyEBbznfA34xx7mtSb0ibpQT/view",
+        "text_color": "#1A73E8",
+        "italic": false,
+        "font_family": "Roboto",
+        "font_size": 10
+      },
+      {
+        "text": ", run each module's 00_PreRead notebook before class, follow along in the 01\u201307 Live Lab notebooks, and keep the ",
+        "bold": false,
+        "italic": false,
+        "text_color": "#202124",
+        "font_family": "Roboto",
+        "font_size": 10
+      },
+      {
+        "text": "Master Coursebook (Ch0\u2013Ch7)",
+        "url": "https://drive.google.com/file/d/1c5utNmsIYYw_FtT94coDNEorGA-3dhX8/view",
+        "text_color": "#1A73E8",
+        "italic": false,
+        "font_family": "Roboto",
+        "font_size": 10
+      },
+      {
+        "text": " beside you (paired with standalone Ch0\u2013Ch3 books in folders 01\u201303).",
+        "bold": false,
+        "italic": false,
+        "text_color": "#202124",
+        "font_family": "Roboto",
+        "font_size": 10
+      }
+    ]
+  },
+  {
+    "op": "rich-text",
+    "bullet_preset": "BULLET_DISC_CIRCLE_SQUARE",
+    "space_above": 1,
+    "space_below": 1,
+    "runs": [
+      {
+        "text": "Facilitators / Instructors",
+        "bold": true,
+        "italic": false,
+        "text_color": "#00695C",
+        "font_family": "Roboto",
+        "font_size": 10
+      },
+      {
+        "text": ": Open the ",
+        "bold": false,
+        "italic": false,
+        "text_color": "#202124",
+        "font_family": "Roboto",
+        "font_size": 10
+      },
+      {
+        "text": "Master Instructor Binder (Mod1\u2013Mod7)",
+        "url": "https://drive.google.com/file/d/1ys035dvM8CLr0XsO0rIfkB9oKfzEWCJO/view",
+        "text_color": "#1A73E8",
+        "italic": false,
+        "font_family": "Roboto",
+        "font_size": 10
+      },
+      {
+        "text": " for program pacing, present each module's Mod1\u2013Mod7 50-Slide Google Slides deck (slides 1\u201335 core + slides 36\u201350 deep-dive clinics with spoken presenter notes), and use the Phase1\u2013Phase7 Playbooks for timing cues.",
+        "bold": false,
+        "italic": false,
+        "text_color": "#202124",
+        "font_family": "Roboto",
+        "font_size": 10
+      }
+    ]
+  },
+  {
+    "op": "rich-text",
+    "bullet_preset": "BULLET_DISC_CIRCLE_SQUARE",
+    "space_above": 1,
+    "space_below": 3,
+    "runs": [
+      {
+        "text": "Program Evaluators / Self-Study",
+        "bold": true,
+        "italic": false,
+        "text_color": "#137333",
+        "font_family": "Roboto",
+        "font_size": 10
+      },
+      {
+        "text": ": Grade Module 7 breakout pitches using the ",
+        "bold": false,
+        "italic": false,
+        "text_color": "#202124",
+        "font_family": "Roboto",
+        "font_size": 10
+      },
+      {
+        "text": "20-Point Capstone Rubric",
+        "url": "https://drive.google.com/file/d/10f2uoqpkSfW-cmQA4vKySJr-5VVokw4G/view",
+        "text_color": "#1A73E8",
+        "italic": false,
+        "font_family": "Roboto",
+        "font_size": 10
+      },
+      {
+        "text": ", administer the ",
+        "bold": false,
+        "italic": false,
+        "text_color": "#202124",
+        "font_family": "Roboto",
+        "font_size": 10
+      },
+      {
+        "text": "29Q Certification Exam",
+        "url": "https://drive.google.com/file/d/182NGn3nvAe_o5ooQ4ZC-dGKrJbLE5TZP/view",
+        "text_color": "#1A73E8",
+        "italic": false,
+        "font_family": "Roboto",
+        "font_size": 10
+      },
+      {
+        "text": " (passing bar 80% / 24 of 29), and assign optional CrestPay Horizon notebooks for extra hands-on reinforcement.",
+        "bold": false,
+        "italic": false,
+        "text_color": "#202124",
+        "font_family": "Roboto",
+        "font_size": 10
+      }
+    ]
+  },
+  {
+    "op": "heading",
+    "text": "2. Top-Level Drive Folder Map",
+    "level": "2",
+    "font_family": "Roboto",
+    "font_size": 14.5,
+    "bold": true,
+    "text_color": "#1E2761",
+    "space_above": 9,
+    "space_below": 3
+  },
+  {
+    "op": "append",
+    "text": "Top-level folders are numbered sequentially from 00 to 09 so your Drive window sorts automatically in chronological delivery order. Click any folder name below to jump directly inside that directory.",
+    "font_family": "Roboto",
+    "font_size": 10,
+    "text_color": "#202124",
+    "space_below": 3
+  },
+  {
+    "op": "insert-table",
+    "table_rich_data": [
+      [
+        [
+          {
+            "text": "Folder",
+            "bold": true,
+            "italic": false,
+            "text_color": "#FFFFFF",
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ],
+        [
+          {
+            "text": "Audience",
+            "bold": true,
+            "italic": false,
+            "text_color": "#FFFFFF",
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ],
+        [
+          {
+            "text": "Contents & When to Open",
+            "bold": true,
+            "italic": false,
+            "text_color": "#FFFFFF",
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "00_Masters_And_Onboarding",
+            "url": "https://drive.google.com/drive/folders/1ncwsicwNzsVDHMghc6oBSsYfTl_mnqig",
+            "text_color": "#1A73E8",
+            "bold": true,
+            "italic": false,
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ],
+        [
+          {
+            "text": "Everyone (First)",
+            "bold": false,
+            "italic": false,
+            "text_color": "#202124",
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ],
+        [
+          {
+            "text": "Onboarding Kit",
+            "url": "https://drive.google.com/file/d/15P5IjiCZSyEBbznfA34xx7mtSb0ibpQT/view",
+            "text_color": "#1A73E8",
+            "bold": false,
+            "italic": false,
+            "font_family": "Roboto",
+            "font_size": 8.5
+          },
+          {
+            "text": " (Day 0 tech setup), ",
+            "bold": false,
+            "italic": false,
+            "text_color": "#202124",
+            "font_family": "Roboto",
+            "font_size": 8.5
+          },
+          {
+            "text": "Master Coursebook",
+            "url": "https://drive.google.com/file/d/1c5utNmsIYYw_FtT94coDNEorGA-3dhX8/view",
+            "text_color": "#1A73E8",
+            "bold": false,
+            "italic": false,
+            "font_family": "Roboto",
+            "font_size": 8.5
+          },
+          {
+            "text": " (full Ch0\u2013Ch7 guide), and ",
+            "bold": false,
+            "italic": false,
+            "text_color": "#202124",
+            "font_family": "Roboto",
+            "font_size": 8.5
+          },
+          {
+            "text": "Master Instructor Binder",
+            "url": "https://drive.google.com/file/d/1ys035dvM8CLr0XsO0rIfkB9oKfzEWCJO/view",
+            "text_color": "#1A73E8",
+            "bold": false,
+            "italic": false,
+            "font_family": "Roboto",
+            "font_size": 8.5
+          },
+          {
+            "text": ".",
+            "bold": false,
+            "italic": false,
+            "text_color": "#202124",
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "01_Mod1 through 07_Mod7",
+            "url": "https://drive.google.com/drive/folders/1kXMWy4msNTA2QARodHDasziaOlzefURb",
+            "text_color": "#1A73E8",
+            "bold": true,
+            "italic": false,
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ],
+        [
+          {
+            "text": "Session Delivery",
+            "bold": false,
+            "italic": false,
+            "text_color": "#202124",
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ],
+        [
+          {
+            "text": "Module-by-module folders holding the Pre-Read notebook, 50-Slide teaching deck (with presenter notes), Live Lab notebook, and Facilitator Playbook.",
+            "bold": false,
+            "italic": false,
+            "text_color": "#202124",
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "08_Certification_And_Capstone",
+            "url": "https://drive.google.com/drive/folders/1oZPYKr4pu4NNpzDykPVR84rq9oUcnLb2",
+            "text_color": "#1A73E8",
+            "bold": true,
+            "italic": false,
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ],
+        [
+          {
+            "text": "Closing Assessment",
+            "bold": false,
+            "italic": false,
+            "text_color": "#202124",
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ],
+        [
+          {
+            "text": "29Q Exam Bank",
+            "url": "https://drive.google.com/file/d/182NGn3nvAe_o5ooQ4ZC-dGKrJbLE5TZP/view",
+            "text_color": "#1A73E8",
+            "bold": false,
+            "italic": false,
+            "font_family": "Roboto",
+            "font_size": 8.5
+          },
+          {
+            "text": " (80% / 24-of-29 passing bar), ",
+            "bold": false,
+            "italic": false,
+            "text_color": "#202124",
+            "font_family": "Roboto",
+            "font_size": 8.5
+          },
+          {
+            "text": "LMS Excel",
+            "url": "https://drive.google.com/file/d/1CrmAKoBrwxFIpopOMBbpco1gccLzGahd/view",
+            "text_color": "#1A73E8",
+            "bold": false,
+            "italic": false,
+            "font_family": "Roboto",
+            "font_size": 8.5
+          },
+          {
+            "text": " / ",
+            "bold": false,
+            "italic": false,
+            "text_color": "#202124",
+            "font_family": "Roboto",
+            "font_size": 8.5
+          },
+          {
+            "text": "CSV",
+            "url": "https://drive.google.com/file/d/18fuBzBQOvJaBrrpehf0Zy7aKt3y41ueD/view",
+            "text_color": "#1A73E8",
+            "bold": false,
+            "italic": false,
+            "font_family": "Roboto",
+            "font_size": 8.5
+          },
+          {
+            "text": ", and the ",
+            "bold": false,
+            "italic": false,
+            "text_color": "#202124",
+            "font_family": "Roboto",
+            "font_size": 8.5
+          },
+          {
+            "text": "Mod 7 Capstone Rubric",
+            "url": "https://drive.google.com/file/d/10f2uoqpkSfW-cmQA4vKySJr-5VVokw4G/view",
+            "text_color": "#1A73E8",
+            "bold": false,
+            "italic": false,
+            "font_family": "Roboto",
+            "font_size": 8.5
+          },
+          {
+            "text": ".",
+            "bold": false,
+            "italic": false,
+            "text_color": "#202124",
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "09_Practice_And_Solutions_CrestPay",
+            "url": "https://drive.google.com/drive/folders/1vd3INMYPIBbbtwqHNgQV-sobQbluSjqV",
+            "text_color": "#1A73E8",
+            "bold": true,
+            "italic": false,
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ],
+        [
+          {
+            "text": "Optional Extra Practice",
+            "bold": false,
+            "italic": false,
+            "text_color": "#202124",
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ],
+        [
+          {
+            "text": "Standalone 7-module CrestPay Horizon merchant case study organized into Practice Notebooks and Solutions Notebooks.",
+            "bold": false,
+            "italic": false,
+            "text_color": "#202124",
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "Archive (Superseded) & _Archive_Deprecated",
+            "bold": true,
+            "italic": false,
+            "text_color": "#5F6368",
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ],
+        [
+          {
+            "text": "Reference Only",
+            "bold": false,
+            "italic": false,
+            "text_color": "#5F6368",
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ],
+        [
+          {
+            "text": "Retired v1 drafts and legacy slide decks preserved strictly for audit trail; do not use for live delivery.",
+            "bold": false,
+            "italic": false,
+            "text_color": "#5F6368",
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ]
+      ]
+    ],
+    "table_header_bg_color": "#1E2761",
+    "table_header_text_color": "#FFFFFF",
+    "table_header_bold": true,
+    "table_font_family": "Roboto",
+    "table_font_size": 8.5,
+    "table_col_widths": [
+      178,
+      73,
+      200
+    ],
+    "table_border_color": "#DADCE0",
+    "table_border_width": 0.5
+  },
+  {
+    "op": "append",
+    "text": "Note on Archives: Deprecated drafts inside Archive (Superseded) and _Archive_Deprecated are preserved intentionally for audit traceability and never needed for live delivery.",
+    "font_family": "Roboto",
+    "font_size": 9,
+    "italic": true,
+    "text_color": "#5F6368",
+    "space_above": 3,
+    "space_below": 3
+  },
+  {
+    "op": "heading",
+    "text": "3. Module-by-Module Delivery Sequence (Hours 1\u201316)",
+    "level": "2",
+    "font_family": "Roboto",
+    "font_size": 14.5,
+    "bold": true,
+    "text_color": "#1E2761",
+    "space_above": 9,
+    "space_below": 3
+  },
+  {
+    "op": "append",
+    "text": "Follow each module strictly in sequence from Module 1 through Module 7. Within each folder, complete the Pre-Read notebook first, teach or review from the 50-Slide Google Slides deck alongside the Live Lab notebook, and consult the Facilitator Playbook for lab debriefs.",
+    "font_family": "Roboto",
+    "font_size": 10,
+    "text_color": "#202124",
+    "space_below": 3
+  },
+  {
+    "op": "insert-table",
+    "table_rich_data": [
+      [
+        [
+          {
+            "text": "Module & Hours",
+            "bold": true,
+            "italic": false,
+            "text_color": "#FFFFFF",
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ],
+        [
+          {
+            "text": "Core Focus",
+            "bold": true,
+            "italic": false,
+            "text_color": "#FFFFFF",
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ],
+        [
+          {
+            "text": "Step 1: Pre-Read",
+            "bold": true,
+            "italic": false,
+            "text_color": "#FFFFFF",
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ],
+        [
+          {
+            "text": "Step 2: Slides",
+            "bold": true,
+            "italic": false,
+            "text_color": "#FFFFFF",
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ],
+        [
+          {
+            "text": "Step 3: Live Lab",
+            "bold": true,
+            "italic": false,
+            "text_color": "#FFFFFF",
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ],
+        [
+          {
+            "text": "Facilitator Docs",
+            "bold": true,
+            "italic": false,
+            "text_color": "#FFFFFF",
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "Mod 1 (Hrs 1\u20132)",
+            "url": "https://drive.google.com/drive/folders/1kXMWy4msNTA2QARodHDasziaOlzefURb",
+            "text_color": "#1A73E8",
+            "bold": true,
+            "italic": false,
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ],
+        [
+          {
+            "text": "Foundations & Payments Economics",
+            "bold": false,
+            "italic": false,
+            "text_color": "#202124",
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ],
+        [
+          {
+            "text": "Open Colab",
+            "url": "https://colab.research.google.com/drive/1B7JFfDMyU-Eakaf4G6vr0HWPDkx9eROO",
+            "text_color": "#1A73E8",
+            "bold": false,
+            "italic": false,
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ],
+        [
+          {
+            "text": "50-Slide Deck",
+            "url": "https://docs.google.com/presentation/d/11nPswPQJpDoPvlLuCZzhBxqhbg_dq1zuqtAtuAP4FX8/edit",
+            "text_color": "#1A73E8",
+            "bold": false,
+            "italic": false,
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ],
+        [
+          {
+            "text": "Open Colab",
+            "url": "https://colab.research.google.com/drive/1LA1WyZ7iS1tqN6HtnIqiTtUFgJ6Bai_U",
+            "text_color": "#1A73E8",
+            "bold": false,
+            "italic": false,
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ],
+        [
+          {
+            "text": "Playbook",
+            "url": "https://drive.google.com/file/d/1AurKy9qqENFKu3KyqJjMfJrGpRbvxD6U/view",
+            "text_color": "#1A73E8",
+            "bold": false,
+            "italic": false,
+            "font_family": "Roboto",
+            "font_size": 8.5
+          },
+          {
+            "text": "  \u2022  ",
+            "bold": false,
+            "italic": false,
+            "text_color": "#202124",
+            "font_family": "Roboto",
+            "font_size": 8.5
+          },
+          {
+            "text": "Chapter Doc",
+            "url": "https://drive.google.com/file/d/11Nr8LGiM-tZMJm_A2HK_WZEUdl9WcEYx/view",
+            "text_color": "#1A73E8",
+            "bold": false,
+            "italic": false,
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "Mod 2 (Hrs 3\u20135)",
+            "url": "https://drive.google.com/drive/folders/1_N4-QDfXCovVeXgHBPeivN0GqvQEtl5K",
+            "text_color": "#1A73E8",
+            "bold": true,
+            "italic": false,
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ],
+        [
+          {
+            "text": "Python, NumPy, Pandas & Visuals",
+            "bold": false,
+            "italic": false,
+            "text_color": "#202124",
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ],
+        [
+          {
+            "text": "Open Colab",
+            "url": "https://colab.research.google.com/drive/1u0KKnGsWxn54vGVPvMOxv2Ojcr2BRSJN",
+            "text_color": "#1A73E8",
+            "bold": false,
+            "italic": false,
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ],
+        [
+          {
+            "text": "50-Slide Deck",
+            "url": "https://docs.google.com/presentation/d/1gO-N-ftTBHcfI7yFBMKwSACRN7sO0gY0pDy5erpTCYM/edit",
+            "text_color": "#1A73E8",
+            "bold": false,
+            "italic": false,
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ],
+        [
+          {
+            "text": "Open Colab",
+            "url": "https://colab.research.google.com/drive/1KFoRDmFzUomUwyQhHDFpvHqRTsImDnH9",
+            "text_color": "#1A73E8",
+            "bold": false,
+            "italic": false,
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ],
+        [
+          {
+            "text": "Playbook",
+            "url": "https://drive.google.com/file/d/1LAXprlVcSEEi-CQl7MZZ_WdYVbnZWevh/view",
+            "text_color": "#1A73E8",
+            "bold": false,
+            "italic": false,
+            "font_family": "Roboto",
+            "font_size": 8.5
+          },
+          {
+            "text": "  \u2022  ",
+            "bold": false,
+            "italic": false,
+            "text_color": "#202124",
+            "font_family": "Roboto",
+            "font_size": 8.5
+          },
+          {
+            "text": "Chapter Doc",
+            "url": "https://drive.google.com/file/d/15kzC0Fl1DMgESTJAoONZcglo8JHaJFGe/view",
+            "text_color": "#1A73E8",
+            "bold": false,
+            "italic": false,
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "Mod 3 (Hr 6)",
+            "url": "https://drive.google.com/drive/folders/1mIxYY6FmygCXZEdIyn9V9WxFwqjRMJRU",
+            "text_color": "#1A73E8",
+            "bold": true,
+            "italic": false,
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ],
+        [
+          {
+            "text": "Descriptive Statistics & Telemetry",
+            "bold": false,
+            "italic": false,
+            "text_color": "#202124",
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ],
+        [
+          {
+            "text": "Open Colab",
+            "url": "https://colab.research.google.com/drive/1oTd_dCh22FpQMIQO9VfMpJZQRuNhAoZq",
+            "text_color": "#1A73E8",
+            "bold": false,
+            "italic": false,
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ],
+        [
+          {
+            "text": "50-Slide Deck",
+            "url": "https://docs.google.com/presentation/d/1orxtkSrbHFQk6aSAOuxmnlI0fj-NOo8aqbOXfsGix18/edit",
+            "text_color": "#1A73E8",
+            "bold": false,
+            "italic": false,
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ],
+        [
+          {
+            "text": "Open Colab",
+            "url": "https://colab.research.google.com/drive/1YTohItb47s--sjaJywbsplCYJHrOztJS",
+            "text_color": "#1A73E8",
+            "bold": false,
+            "italic": false,
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ],
+        [
+          {
+            "text": "Playbook",
+            "url": "https://drive.google.com/file/d/1gAIj7bkJi5waKJ68k1NBbGRGXwh9_yCq/view",
+            "text_color": "#1A73E8",
+            "bold": false,
+            "italic": false,
+            "font_family": "Roboto",
+            "font_size": 8.5
+          },
+          {
+            "text": "  \u2022  ",
+            "bold": false,
+            "italic": false,
+            "text_color": "#202124",
+            "font_family": "Roboto",
+            "font_size": 8.5
+          },
+          {
+            "text": "Chapter Doc",
+            "url": "https://drive.google.com/file/d/1ehpmXI2vbp3KBxC5lEGGGT0IS1uq8ABE/view",
+            "text_color": "#1A73E8",
+            "bold": false,
+            "italic": false,
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "Mod 4 (Hrs 7\u20138)",
+            "url": "https://drive.google.com/drive/folders/1tPSGFmcNeliHEbu7mHE_jiy3m_f-HgIq",
+            "text_color": "#1A73E8",
+            "bold": true,
+            "italic": false,
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ],
+        [
+          {
+            "text": "Diagnostic EDA & Pipelines",
+            "bold": false,
+            "italic": false,
+            "text_color": "#202124",
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ],
+        [
+          {
+            "text": "Open Colab",
+            "url": "https://colab.research.google.com/drive/1W1PPmJ4awYCWOTI3yg0Du-rKQGjfqdOR",
+            "text_color": "#1A73E8",
+            "bold": false,
+            "italic": false,
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ],
+        [
+          {
+            "text": "50-Slide Deck",
+            "url": "https://docs.google.com/presentation/d/1Dss6yEFDLU2Ebia-y2kLw4VfFZL5ULVq8haTXvfi000/edit",
+            "text_color": "#1A73E8",
+            "bold": false,
+            "italic": false,
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ],
+        [
+          {
+            "text": "Open Colab",
+            "url": "https://colab.research.google.com/drive/1ZJnzo70A9wCynAFghsHT4f_2nDmCqNdW",
+            "text_color": "#1A73E8",
+            "bold": false,
+            "italic": false,
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ],
+        [
+          {
+            "text": "Playbook",
+            "url": "https://drive.google.com/file/d/1XHvr-RsHtZFbnKVKpI5ZkEv42IDqd7wh/view",
+            "text_color": "#1A73E8",
+            "bold": false,
+            "italic": false,
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "Mod 5 (Hrs 9\u201310)",
+            "url": "https://drive.google.com/drive/folders/1xDww-31AgYotq09JuuFmeke5wl-DxCyN",
+            "text_color": "#1A73E8",
+            "bold": true,
+            "italic": false,
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ],
+        [
+          {
+            "text": "CFO Spend Forecasting (LassoCV \u03b1=11.94, R\u00b2=0.9811)",
+            "bold": false,
+            "italic": false,
+            "text_color": "#202124",
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ],
+        [
+          {
+            "text": "Open Colab",
+            "url": "https://colab.research.google.com/drive/161VVgI0qgIMfYmJqy1T1-V9Bs-Veeq2p",
+            "text_color": "#1A73E8",
+            "bold": false,
+            "italic": false,
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ],
+        [
+          {
+            "text": "50-Slide Deck",
+            "url": "https://docs.google.com/presentation/d/1V0qBob3cAWbkQqyExygbCziS--sHyd_0JEYH9r9PQB0/edit",
+            "text_color": "#1A73E8",
+            "bold": false,
+            "italic": false,
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ],
+        [
+          {
+            "text": "Open Colab",
+            "url": "https://colab.research.google.com/drive/1RQK64UpR_-TVHRHGNRnIdY6oVVIeu1Ul",
+            "text_color": "#1A73E8",
+            "bold": false,
+            "italic": false,
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ],
+        [
+          {
+            "text": "Playbook",
+            "url": "https://drive.google.com/file/d/177urs7sGqqaL6toIoG6Vf40v7sCuTuP5/view",
+            "text_color": "#1A73E8",
+            "bold": false,
+            "italic": false,
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "Mod 6 (Hrs 11\u201314)",
+            "url": "https://drive.google.com/drive/folders/1oZWyVvyJhdDJrnNMdIYFeXgIxpn0agur",
+            "text_color": "#1A73E8",
+            "bold": true,
+            "italic": false,
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ],
+        [
+          {
+            "text": "CRO Default Risk (AUC=0.8478, -53.0% Loss Cut)",
+            "bold": false,
+            "italic": false,
+            "text_color": "#202124",
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ],
+        [
+          {
+            "text": "Open Colab",
+            "url": "https://colab.research.google.com/drive/12C_8PhLmNI0GfAGZJWg6lIe5I50naVUe",
+            "text_color": "#1A73E8",
+            "bold": false,
+            "italic": false,
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ],
+        [
+          {
+            "text": "50-Slide Deck",
+            "url": "https://docs.google.com/presentation/d/10bn3vc5Tj70BkpddNCLeJUUhn61JLRBWHqMHQAvFyKE/edit",
+            "text_color": "#1A73E8",
+            "bold": false,
+            "italic": false,
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ],
+        [
+          {
+            "text": "Open Colab",
+            "url": "https://colab.research.google.com/drive/1Eqlzh37-Y08__vaQiHW3v1-qf2hpGpA6",
+            "text_color": "#1A73E8",
+            "bold": false,
+            "italic": false,
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ],
+        [
+          {
+            "text": "Playbook",
+            "url": "https://drive.google.com/file/d/1fTDZwyvalamwjd9gZ4mxcPY_uOjgGdKS/view",
+            "text_color": "#1A73E8",
+            "bold": false,
+            "italic": false,
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "Mod 7 (Hrs 15\u201316)",
+            "url": "https://drive.google.com/drive/folders/17tdcimCW8Rj4rIZl1vyZzXXqqxQtJ5TS",
+            "text_color": "#1A73E8",
+            "bold": true,
+            "italic": false,
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ],
+        [
+          {
+            "text": "CMO Personas (K=4, ARI=0.9946) & PSI MLOps",
+            "bold": false,
+            "italic": false,
+            "text_color": "#202124",
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ],
+        [
+          {
+            "text": "Open Colab",
+            "url": "https://colab.research.google.com/drive/1hG13BFxHiwsqfFR7-Dw4QldIT5h5o26E",
+            "text_color": "#1A73E8",
+            "bold": false,
+            "italic": false,
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ],
+        [
+          {
+            "text": "50-Slide Deck",
+            "url": "https://docs.google.com/presentation/d/1NCPQwZWeslgEc9XhUjXBWNHP9p9K65_HcadhPk66be0/edit",
+            "text_color": "#1A73E8",
+            "bold": false,
+            "italic": false,
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ],
+        [
+          {
+            "text": "Open Colab",
+            "url": "https://colab.research.google.com/drive/1Gecu-GEeez1uV-QBH0HEiF-mVzxyaGvr",
+            "text_color": "#1A73E8",
+            "bold": false,
+            "italic": false,
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ],
+        [
+          {
+            "text": "Playbook",
+            "url": "https://drive.google.com/file/d/1yTJWYNzZA6n_X1pN6hw8S-d8FunzksmG/view",
+            "text_color": "#1A73E8",
+            "bold": false,
+            "italic": false,
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ]
+      ]
+    ],
+    "table_header_bg_color": "#1E2761",
+    "table_header_text_color": "#FFFFFF",
+    "table_header_bold": true,
+    "table_font_family": "Roboto",
+    "table_font_size": 8.5,
+    "table_col_widths": [
+      89,
+      122,
+      52,
+      58,
+      52,
+      78
+    ],
+    "table_border_color": "#DADCE0",
+    "table_border_width": 0.5
+  },
+  {
+    "op": "append",
+    "text": "Tip for Instructors: Slides 1\u201335 in each deck cover the core classroom timed curriculum; Slides 36\u201350 provide optional quantitative deep dives, boardroom debates, and rapid-fire drills if cohorts finish labs early.",
+    "font_family": "Roboto",
+    "font_size": 9,
+    "italic": true,
+    "text_color": "#5F6368",
+    "space_above": 3,
+    "space_below": 3
+  },
+  {
+    "op": "heading",
+    "text": "4. Master Manuals, Assessments & Bonus Case Study",
+    "level": "2",
+    "font_family": "Roboto",
+    "font_size": 14.5,
+    "bold": true,
+    "text_color": "#1E2761",
+    "space_above": 9,
+    "space_below": 3
+  },
+  {
+    "op": "append",
+    "text": "Beyond the seven core classroom folders, three specialized resource sets unify full-program highlights, LMS certification testing, and independent post-course practice. Folders 01\u201303 hold extended standalone chapter textbooks (Ch0\u2013Ch3), while Modules 4\u20137 are delivered in full depth through the Jupyter notebooks and slide decks alongside the unified overview manual.",
+    "font_family": "Roboto",
+    "font_size": 10,
+    "text_color": "#202124",
+    "space_below": 3
+  },
+  {
+    "op": "rich-text",
+    "paragraph_bg_color": "#FEF7E0",
+    "font_size": 9.5,
+    "space_below": 3,
+    "runs": [
+      {
+        "text": "Bonus Track Tip: ",
+        "bold": true,
+        "italic": false,
+        "text_color": "#202124",
+        "font_family": "Roboto",
+        "font_size": 9.5
+      },
+      {
+        "text": "For independent hands-on practice on a fresh FinTech SMB dataset without altering NovaPay class outputs, open folder 09 (CrestPay \u00d7 Horizon Commerce: 2.10% take-rate vs. $8,000 default charge-off) via ",
+        "bold": false,
+        "italic": false,
+        "text_color": "#202124",
+        "font_family": "Roboto",
+        "font_size": 9.5
+      },
+      {
+        "text": "Master_Coursebook_Ch0_Ch7_Unified.docx",
+        "url": "https://drive.google.com/file/d/1c5utNmsIYYw_FtT94coDNEorGA-3dhX8/view",
+        "text_color": "#1A73E8",
+        "bold": true,
+        "italic": false,
+        "font_family": "Roboto",
+        "font_size": 9.5
+      },
+      {
+        "text": " and 09_Practice_And_Solutions_CrestPay.",
+        "bold": false,
+        "italic": false,
+        "text_color": "#202124",
+        "font_family": "Roboto",
+        "font_size": 9.5
+      }
+    ]
+  },
+  {
+    "op": "heading",
+    "text": "5. Quantitative Mandates Explained (What Metrics Mean in Banking P&L)",
+    "level": "2",
+    "font_family": "Roboto",
+    "font_size": 14.5,
+    "bold": true,
+    "text_color": "#1E2761",
+    "space_above": 10,
+    "space_below": 3
+  },
+  {
+    "op": "rich-text",
+    "bullet_preset": "BULLET_DISC_CIRCLE_SQUARE",
+    "space_above": 2,
+    "space_below": 3,
+    "runs": [
+      {
+        "text": "CFO Spend Forecasting \u2014 LassoCV L1 (R\u00b2 = 0.9811, RMSE = $447): ",
+        "bold": true,
+        "italic": false,
+        "text_color": "#1E2761",
+        "font_family": "Roboto",
+        "font_size": 10
+      },
+      {
+        "text": "Treasury forecasts unseen next-quarter card spend ($570\u2013$15,954 across n=200 holdout accounts) to size Apex's 1.85% interchange revenue pool. Because avg_monthly_spend correlates at r = +0.999 with trailing spend (VIF = 15.19), unpenalized OLS weights swing unstably; scaled LassoCV (alpha = 11.94) minimizes SSR + alpha * sum(|beta_j|), zeroing tenure, age, and utilization cleanly. R\u00b2 = 0.9811 (Adjusted R\u00b2 = 0.9802, vs. 0.7643 1-feature OLS and 0.9380 / $809 Clean 6f OLS) means 98.11% of spend variance is explained, while RMSE = $447 (7.31% WAPE) bounds single-card misses so unbiased errors (-$3.66 mean) cancel to just 0.07% portfolio revenue error.",
+        "bold": false,
+        "italic": false,
+        "text_color": "#202124",
+        "font_family": "Roboto",
+        "font_size": 10
+      }
+    ]
+  },
+  {
+    "op": "rich-text",
+    "bullet_preset": "BULLET_DISC_CIRCLE_SQUARE",
+    "space_above": 1,
+    "space_below": 3,
+    "runs": [
+      {
+        "text": "CRO Default Risk Scoring \u2014 Logistic Regression (ROC-AUC = 0.8478, Loss Cut 53.0%: $132,850 \u2192 $62,500): ",
+        "bold": true,
+        "italic": false,
+        "text_color": "#00695C",
+        "font_family": "Roboto",
+        "font_size": 10
+      },
+      {
+        "text": "Classifies repayment probability P(Good|x) = 1 / (1 + exp(-(b0 + b^T z))) on n=250 test accounts with transparent SR 11-7 / ECOA log-odds reason codes and top probability calibration (Brier = 0.1367, PR-AUC = 0.9123). ROC-AUC = 0.8478 (82.0% Test Acc) means a randomly drawn Good account scores safer than a Bad account 84.8% of the time (vs. depth-15 trees collapsing 100.0% \u2192 68.8% across 129 leaves). Under Expected Loss = (FP * $5,000) + (FN * $150), raising approval cutoff from p >= 0.50 (26 FP, 19 FN \u2192 $132,850) to p >= 0.80 (11 FP, 50 FN \u2192 $62,500) lifts Bad Recall from 66.2% to 85.7% and saves $70,350 (-53.0%), alongside clean Bayes prior-odds recalibration (+2.1350 shift to 95/5).",
+        "bold": false,
+        "italic": false,
+        "text_color": "#202124",
+        "font_family": "Roboto",
+        "font_size": 10
+      }
+    ]
+  },
+  {
+    "op": "rich-text",
+    "bullet_preset": "BULLET_DISC_CIRCLE_SQUARE",
+    "space_above": 1,
+    "space_below": 4,
+    "runs": [
+      {
+        "text": "CMO Cardholder Personas \u2014 Unsupervised K-Means (K = 4, ARI = 0.9946): ",
+        "bold": true,
+        "italic": false,
+        "text_color": "#137333",
+        "font_family": "Roboto",
+        "font_size": 10
+      },
+      {
+        "text": "Segments all 1,000 standardized accounts across 5 behavioral metrics with zero outcome labels exposed (unscaled spend's 57,938x variance wrecks ARI down to 0.5404 without StandardScaler). Minimizing inertia drops WCSS 65.0% from K=2 \u2192 K=4 (1,718.4 \u2192 602.1; CH peaks at 2,424.8; Silhouette = 0.5672), cleanly isolating Affluent Travelers (n=218, $8,532, 7.34% def), Everyday Prime (n=329, $3,473, 23.40% def), High-Util Revolvers (n=258, 78.0% util, 74.42% def \u2192 credit freeze, no spend promos), and Dormants (n=195, $387, 11.79% def). Post-hoc ARI = 0.9946 (Ward = 0.9854; KM\u2013Ward = 0.9909) confirms 99.5% latent recovery, governed monthly via PSI drift (<0.10 / 0.10\u20130.25 / >0.25; Month 6 = 1.7190) and a 10% holdout control (920/80).",
+        "bold": false,
+        "italic": false,
+        "text_color": "#202124",
+        "font_family": "Roboto",
+        "font_size": 10
+      }
+    ]
+  },
+  {
+    "op": "horizontal-rule"
+  },
+  {
+    "op": "append",
+    "text": "NovaPay \u00d7 Apex National Bank Analytics Program  \u2022  Canonical seed=42 Curriculum Directory",
+    "alignment": "CENTER",
+    "font_family": "Roboto",
+    "font_size": 8,
+    "italic": true,
+    "text_color": "#9AA0A6",
+    "space_above": 2
+  }
+]

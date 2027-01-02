@@ -1,0 +1,139 @@
+{
+  "disp": [
+    {
+      "feature": "prev_quarter_spend",
+      "n": 1000,
+      "mean": 3850.91,
+      "median": 2963.57,
+      "sd": 3545.12,
+      "var": 12567876.33,
+      "iqr": 2315.75,
+      "range": 30255.3,
+      "min": 80.0,
+      "max": 30335.3,
+      "cv_pct": 92.1,
+      "skew": 2.515
+    },
+    {
+      "feature": "next_quarter_spend",
+      "n": 1000,
+      "mean": 5121.74,
+      "median": 4094.43,
+      "sd": 3394.93,
+      "var": 11525530.72,
+      "iqr": 2911.74,
+      "range": 15384.09,
+      "min": 570.39,
+      "max": 15954.48,
+      "cv_pct": 66.3,
+      "skew": 1.101
+    },
+    {
+      "feature": "annual_income_k",
+      "n": 1000,
+      "mean": 84.72,
+      "median": 73.57,
+      "sd": 38.43,
+      "var": 1476.62,
+      "iqr": 40.98,
+      "range": 182.6,
+      "min": 28.0,
+      "max": 210.6,
+      "cv_pct": 45.4,
+      "skew": 1.045
+    },
+    {
+      "feature": "credit_limit",
+      "n": 1000,
+      "mean": 13030.1,
+      "median": 10300.0,
+      "sd": 8882.67,
+      "var": 78901825.82,
+      "iqr": 7300.0,
+      "range": 38600.0,
+      "min": 2000.0,
+      "max": 40600.0,
+      "cv_pct": 68.2,
+      "skew": 1.223
+    },
+    {
+      "feature": "credit_utilization_pct",
+      "n": 1000,
+      "mean": 35.48,
+      "median": 26.68,
+      "sd": 27.47,
+      "var": 754.79,
+      "iqr": 45.44,
+      "range": 98.5,
+      "min": 0.5,
+      "max": 99.0,
+      "cv_pct": 77.4,
+      "skew": 0.758
+    },
+    {
+      "feature": "tenure_months",
+      "n": 1000,
+      "mean": 48.88,
+      "median": 46.0,
+      "sd": 25.7,
+      "var": 660.51,
+      "iqr": 38.0,
+      "range": 134.0,
+      "min": 3.0,
+      "max": 137.0,
+      "cv_pct": 52.6,
+      "skew": 0.433
+    }
+  ],
+  "tier_stats": [
+    {
+      "tier": "Visa Classic",
+      "n": 278,
+      "mean": 1563.82,
+      "median": 655.56,
+      "sd": 2386.52,
+      "iqr": 2090.18,
+      "skew": 8.482
+    },
+    {
+      "tier": "Visa Platinum",
+      "n": 332,
+      "mean": 2893.51,
+      "median": 2750.47,
+      "sd": 3072.92,
+      "iqr": 1266.85,
+      "skew": 5.979
+    },
+    {
+      "tier": "Visa Signature",
+      "n": 230,
+      "mean": 4735.38,
+      "median": 3519.68,
+      "sd": 3043.03,
+      "iqr": 2679.22,
+      "skew": 3.14
+    },
+    {
+      "tier": "Visa Infinite",
+      "n": 160,
+      "mean": 8539.91,
+      "median": 8542.94,
+      "sd": 1315.78,
+      "iqr": 1671.82,
+      "skew": 0.296
+    }
+  ],
+  "full_range": 30255.3,
+  "clean18_range": 13753.57,
+  "full_iqr": 2315.75,
+  "clean18_iqr": 2238.22,
+  "txn_skew": 3.617,
+  "age_skew": 0.286,
+  "inc_spend_pearson_full": 0.6336,
+  "inc_spend_pearson_clean": 0.8095,
+  "inc_spend_spearman_full": 0.5962,
+  "inc_spend_spearman_clean": 0.6115,
+  "corr_util_goodbad": -0.559,
+  "corr_prev_next": 0.7656,
+  "corr_prev_avgmo": 0.7909
+}

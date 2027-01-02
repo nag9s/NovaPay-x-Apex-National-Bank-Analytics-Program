@@ -23,6 +23,7 @@ Both GitHub and [Google Drive](https://drive.google.com/drive/folders/1KfJunVVWa
 * **[`09_Practice_And_Solutions_CrestPay/`](./09_Practice_And_Solutions_CrestPay)** — Parallel **`CrestPay × Horizon Commerce`** SMB lending track:
   * [`Practice_Notebooks/`](./09_Practice_And_Solutions_CrestPay/Practice_Notebooks) ([Google Drive Folder](https://drive.google.com/drive/folders/1fLkmZhuTmD9XRpP5TX_QrtIqMwbh1Dg5)) — 7 `# TODO` starter skeletons (no inline solutions).
   * [`Solutions_Notebooks/`](./09_Practice_And_Solutions_CrestPay/Solutions_Notebooks) ([Google Drive Folder](https://drive.google.com/drive/folders/1zmIu1kvZSOZx4w_Vl4r0yE_KzlTzlJcR)) — 7 executed reference solution notebooks.
+* **[`_Build_Toolkit_And_Agent_Handoff/`](./_Build_Toolkit_And_Agent_Handoff)** — Complete Python production project (notebooks/slides/Word generators, chart builders, audit & Drive sync scripts), [`AGENT_HANDOFF_CONTEXT.md`](./_Build_Toolkit_And_Agent_Handoff/AGENT_HANDOFF_CONTEXT.md), and [`NEXT_AGENT_PROMPT.md`](./_Build_Toolkit_And_Agent_Handoff/NEXT_AGENT_PROMPT.md) for zero-friction agent handoff.
 
 ---
 

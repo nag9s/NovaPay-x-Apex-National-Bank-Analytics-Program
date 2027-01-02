@@ -1,0 +1,36 @@
+{
+  "requests": [
+    {
+      "replaceAllText": {
+        "containsText": {
+          "text": "$62.5K",
+          "matchCase": true
+        },
+        "replaceText": "$67.6K",
+        "pageObjectIds": [
+          "p18",
+          "p18:notes",
+          "p19",
+          "p19:notes",
+          "p23",
+          "p23:notes"
+        ]
+      }
+    },
+    {
+      "replaceAllText": {
+        "containsText": {
+          "text": "$77.9K",
+          "matchCase": true
+        },
+        "replaceText": "$78.0K",
+        "pageObjectIds": [
+          "p19",
+          "p19:notes",
+          "p21",
+          "p21:notes"
+        ]
+      }
+    }
+  ]
+}

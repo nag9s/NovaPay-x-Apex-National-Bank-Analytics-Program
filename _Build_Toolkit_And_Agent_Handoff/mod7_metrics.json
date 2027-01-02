@@ -1,0 +1,110 @@
+{
+  "p99": 13899.1,
+  "k_sweep": [
+    {
+      "k": 2,
+      "inertia": 1828.3,
+      "sil": 0.623,
+      "db": 0.561,
+      "ch": 1731.3
+    },
+    {
+      "k": 3,
+      "inertia": 1024.2,
+      "sil": 0.5412,
+      "db": 0.6423,
+      "ch": 1935.1
+    },
+    {
+      "k": 4,
+      "inertia": 673.2,
+      "sil": 0.5794,
+      "db": 0.594,
+      "ch": 2133.9
+    },
+    {
+      "k": 5,
+      "inertia": 566.2,
+      "sil": 0.5933,
+      "db": 0.5658,
+      "ch": 1947.9
+    },
+    {
+      "k": 6,
+      "inertia": 481.9,
+      "sil": 0.518,
+      "db": 0.858,
+      "ch": 1863.7
+    },
+    {
+      "k": 7,
+      "inertia": 447.3,
+      "sil": 0.506,
+      "db": 0.9739,
+      "ch": 1684.4
+    },
+    {
+      "k": 8,
+      "inertia": 415.9,
+      "sil": 0.4084,
+      "db": 1.2251,
+      "ch": 1561.9
+    }
+  ],
+  "ari_km_true": 0.9915,
+  "ari_un_true": 0.5482,
+  "ari_ward_true": 0.9794,
+  "ari_km_ward": 0.9819,
+  "sil_km4": 0.5794,
+  "sil_un4_sc": 0.3405,
+  "sil_ward4": 0.5783,
+  "pca_pc1_pct": 71.52,
+  "pca_pc2_pct": 20.23,
+  "pca_total_pct": 91.75,
+  "personas": {
+    "Affluent Global Travelers": {
+      "n": 218,
+      "inc_k": 148.64,
+      "spend": 8561.88,
+      "spend_cap": 8532.12,
+      "util": 19.4,
+      "txns": 108.76,
+      "xb": 32.85,
+      "def_rate": 7.34,
+      "spend_sum_m": 1.87
+    },
+    "Everyday Prime Transactors": {
+      "n": 330,
+      "inc_k": 77.9,
+      "spend": 3679.67,
+      "spend_cap": 3471.81,
+      "util": 30.27,
+      "txns": 41.28,
+      "xb": 6.66,
+      "def_rate": 23.33,
+      "spend_sum_m": 1.21
+    },
+    "High-Utilization Revolvers": {
+      "n": 257,
+      "inc_k": 52.26,
+      "spend": 2703.13,
+      "spend_cap": 2590.29,
+      "util": 78.11,
+      "txns": 30.86,
+      "xb": 3.14,
+      "def_rate": 74.71,
+      "spend_sum_m": 0.69
+    },
+    "Dormant / Low-Engagement": {
+      "n": 195,
+      "inc_k": 67.6,
+      "spend": 386.8,
+      "spend_cap": 386.8,
+      "util": 6.09,
+      "txns": 4.79,
+      "xb": 1.19,
+      "def_rate": 11.79,
+      "spend_sum_m": 0.08
+    }
+  }
+}
