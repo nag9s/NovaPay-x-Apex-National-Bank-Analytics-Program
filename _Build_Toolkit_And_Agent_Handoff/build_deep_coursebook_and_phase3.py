@@ -362,6 +362,67 @@ def build_coursebook():
     T.add_figure(doc, f"{CM}/mslide14_img4.png", "Figure 7.4: Canonical K=4 Persona Scorecard & Spend-Pool Strategic Bubble Matrix (seed=42).")
     T.add_figure(doc, f"{C7}/mod7_psi_and_ab_mlops.png", "Figure 7.5: NB07 Production MLOps — Live PSI Drift Monitor (0.0072 Green → 1.7190 RED) & 90/10 Holdouts.")
 
+    T.add_section_heading(doc, "7.3 Cross-Module Method & Metric Selection Contract (Chosen vs. Rejected Alternatives)")
+    T.add_body_para(
+        doc,
+        "Across all 16 hours and 7 modules, enterprise analytics mastery rests not merely on coding algorithms correctly, but on proving quantitatively why every chosen estimator, validation protocol, and governance threshold defeats naive alternatives under audit.",
+    )
+    T.add_styled_table(
+        doc,
+        ["Module & Mandate", "Selected Program Standard", "Rejected Alternative", "Why Alternative Fails on Reconciled Apex Data (seed=42)"],
+        [
+            [
+                "Ch 0–1 • Economics & CRISP-DM",
+                "33.3x Cost Matrix ($5,000 FP vs $150 FN) + Left Join (1,000)",
+                "Unweighted 30.80% Portfolio Rate / Inner Join (996)",
+                "One $5K Bad charge-off wipes out $270,270 of spend; inner join erases 4 dormant accounts; blanket policy ignores Platinum 41.57% default risk.",
+            ],
+            [
+                "Ch 2 • Python & Pandas",
+                "NumPy Vectorized Ops + .isna().sum() + Boxplot Pair",
+                "Python Row Loops / .count() Assumptions / Mean Bars",
+                "Row loops crawl at scale; .count() hides 9 NaNs silently; bar charts hide +2.515 spend skew and extreme upper outliers (Q08).",
+            ],
+            [
+                "Ch 3 • Descriptive Stats",
+                "Median ($2,963.57) + IQR ($3,190 -> $3,083) + VIF Check",
+                "Mean ($3,850.91) Alone / Range / Correlation as Cause",
+                "Ten outliers spike Range +120% while IQR moves +3.5%; r=-0.559 shows association only; twin spend (r=+0.999) triggers VIF=15.19.",
+            ],
+            [
+                "Ch 4 • Diagnostic EDA & Prep",
+                "Split-First + Median 26.83% + Tier-Aware P99 ($13,899) + OHE",
+                "Full-Set Fit Leakage / Global IQR ($7,763) / Ordinal A30–A34",
+                "Global IQR mislabels 73.8% of Infinite VIPs; ordinal integer codes fabricate spacing; fitting pre-split leaks holdout statistics.",
+            ],
+            [
+                "Ch 5 • CFO Regression",
+                "LassoCV (α=11.94, R²=0.9811, $447) + Adj R² + WAPE (7.31%)",
+                "Simple OLS ($1,578) / Collinear OLS (VIF=15.19) / MAPE",
+                "Raw R² grows on noise (vs Adj R² 0.9802); MAPE crashes to infinity on $0 cards (10.76% vs 7.31% WAPE); only L1 zeroes noisy clutter.",
+            ],
+            [
+                "Ch 6 • CRO Classification",
+                "LogReg (0.8478 AUC) + p>=0.80 Cutoff (-53.0% Loss) + ECOA",
+                "Blind 0.50 Accuracy ($132.8K) / Depth-15 Tree (100%->68.8%)",
+                "0.80 cutoff lowers Accuracy (82.0%->75.6%) yet cuts expected loss $132,850->$62,500 (+25 pp Bad Recall) with native beta_j * z_j ECOA clarity.",
+            ],
+            [
+                "Ch 7 • CMO Clustering & MLOps",
+                "StandardScaler + K=4 (Sil=0.5672, CH=2,424.8, ARI=0.9946) + PSI",
+                "Unscaled K-Means (ARI 0.5404) / Argmax Sil K=2 / Pre-Post ROI",
+                "K=2 maxes Silhouette (0.6398) only by merging 74.4% Revolvers with 11.8% Dormants; monthly PSI (0.0072->1.7190) + 10% holdouts protect causal lift.",
+            ],
+        ],
+        col_widths=[1.35, 1.85, 1.75, 2.19],
+    )
+    T.add_callout_box(
+        doc,
+        "CANONICAL CROSS-MODULE SYNTHESIS RULE",
+        "Whenever defending any technical decision to Finance, Credit Risk, Marketing, or Federal Reserve SR 11-7 reviewers, lead with both the reconciled winner metric and the quantified failure mode of the rejected alternative.",
+        style="gold",
+    )
+
     out_cb = f"{REPO}/00_Masters_And_Onboarding/Master_Coursebook_Ch0_Ch7_Unified.docx"
     doc.save(out_cb)
     print(f"Saved deep Master Coursebook -> {out_cb}")
@@ -482,6 +543,49 @@ def build_phase3_textbook():
         "FORMAL THREE-HAZARD MANIFEST HANDED TO MODULE 4 & 5",
         "1. Right-Tail Outlier Hazard: 10 extreme spenders (+2.515 skew, +120% Range jump) → Resolved via Tier-Aware P99 Winsorization ($13,899.10) + flag.\n2. Missing Bureau Utilization Hazard: 9 NaNs (0.9%) sitting inside our top r=-0.559 predictor → Resolved via Train-Only Median Imputation (26.83%).\n3. Collinear Twin Hazard: prev_quarter_spend & avg_monthly_spend correlate at r = +0.999 (VIF=15.19) → Resolved via Clean OLS (R²=0.9380) & LassoCV (R²=0.9811).",
         style="teal",
+    )
+
+    T.add_section_heading(doc, "3.6 Module 3 Method & Metric Selection Contract (Chosen vs. Rejected Alternatives)")
+    T.add_body_para(
+        doc,
+        "Statistical discipline in banking requires defending both the selected estimator and why obvious alternatives break under skewed, collinear, or zero-inflated cardholder distributions.",
+    )
+    T.add_styled_table(
+        doc,
+        ["Analytical Decision", "Selected Method / Metric", "Rejected Alternative", "Why Alternative Fails on Apex Data (seed=42)"],
+        [
+            [
+                "Central Tendency (Customer Spend)",
+                "Median ($2,963.57) + Mean ($3,850.91) paired",
+                "Arithmetic Mean ($3,850.91) alone",
+                "Skewness +2.515 pulls Mean +30.0% ($887) above Median; P50 sits inside Gold ($2,980), mis-targeting mass campaigns.",
+            ],
+            [
+                "Dispersion & Outlier Tracking",
+                "IQR ($3,190 -> $3,083, +3.5%) + P99 flag",
+                "Range / Max-Min or Mean +/- 3 SD",
+                "Extreme +30K anomalies inflate Range +120% and SD +46.4%, distorting Gaussian bounds under +3.617 txn skew (kurtosis 11.6).",
+            ],
+            [
+                "Correlation vs. Causality",
+                "Pearson r inside [-1, +1] + Multivariate Models",
+                "Bivariate r = -0.559 treated as causal lever",
+                "Strong association between utilization and repayment never proves direct causation until Mod 5/6 controls and holdouts verify lift.",
+            ],
+            [
+                "Collinear Predictor Pairs",
+                "Clean 6f OLS (R²=0.9380) + LassoCV (α=11.94)",
+                "Keeping avg_monthly_spend (r=+0.999) in OLS",
+                "VIF spikes to 15.19 and splits slopes arbitrarily (+12.39 vs +2,146.95), wrecking p-value stability until L1 Lasso regularizes.",
+            ],
+        ],
+        col_widths=[1.35, 1.85, 1.85, 2.09],
+    )
+    T.add_callout_box(
+        doc,
+        "CHAPTER 3 EXAM & HANDOFF TAKEAWAY",
+        "Whenever distributions carry heavy right tails (+2.515 skew) or collinear twins (r=+0.999), never default to unguarded Means, Range, or unregularized OLS weights—report robust rank metrics alongside mean dollars and hand explicit hazard flags downstream to Module 4.",
+        style="navy",
     )
 
     out_p3 = f"{REPO}/03_Mod3_Descriptive_Stats_Portfolio/Phase3_Ch3_NovaPay_Apex_Textbook_v2.docx"
