@@ -18,7 +18,7 @@ Complete curriculum repository for the **16-Hour Enterprise Data Analytics Progr
 Both GitHub and [Google Drive](https://drive.google.com/drive/folders/1KfJunVVWa-6wJPAa3RjnKdTtuyodM2sM) share the exact same `00`–`09` chronological folder hierarchy:
 
 * **[`00_Masters_And_Onboarding/`](./00_Masters_And_Onboarding)** — Open first: `Onboarding_Troubleshooting_Kit.docx`, `Master_Coursebook_Ch0_Ch7_Unified.docx`, and `Master_Instructor_Binder_Mod1_Mod7.docx`.
-* **`01_Mod1_Foundations_And_Economics/` – `07_Mod7_Cardholder_Segmentation/`** — Each module folder bundles its `00_PreRead_*.ipynb` construct primer, main `01..07_*.ipynb` walkthrough notebook, `Mod*_50Slides` deck (`.pptx`, `.pdf`, `.gslides`), `Mod*_Notebook_Speaker_Notes.docx`, `Mod*_Slides_Speaker_Notes.docx`, Facilitator Playbook, and standalone Chapter Textbooks (`Phase1`–`Phase3`).
+* **`01_Mod1_Foundations_And_Economics/` – `07_Mod7_Cardholder_Segmentation/`** — Each module folder bundles its `00_PreRead_*.ipynb` construct primer, main `01..07_*.ipynb` walkthrough notebook, `Mod*_50Slides` deck (`.pptx`, `.pdf`, `.gslides` — with inline 4-paragraph read-aloud notes + Quick Reference bullets in Presenter View), `Mod*_Notebook_Speaker_Notes.docx`, Facilitator Playbook, and standalone Chapter Textbooks (`Phase1`–`Phase3`).
 * **[`08_Certification_And_Capstone/`](./08_Certification_And_Capstone)** — `29Q_Certification_Bank.docx` (80% / 24-of-29 passing bar), LMS imports (`_LMS.csv`, `_LMS.xlsx`), and `Mod7_Capstone_Brief_Rubric.docx`.
 * **[`09_Practice_And_Solutions_CrestPay/`](./09_Practice_And_Solutions_CrestPay)** — Parallel **`CrestPay × Horizon Commerce`** SMB lending track:
   * [`Practice_Notebooks/`](./09_Practice_And_Solutions_CrestPay/Practice_Notebooks) ([Google Drive Folder](https://drive.google.com/drive/folders/1fLkmZhuTmD9XRpP5TX_QrtIqMwbh1Dg5)) — 7 `# TODO` starter skeletons (no inline solutions).
@@ -84,16 +84,7 @@ Every `.ipynb` notebook in the curriculum (`7` Pre-Read + `7` Main NovaPay Labs 
 
 ---
 
-## Slide Speaker Notes Companion Manuals (`7` Print Guides · `350` Slides · Zero Commentary + Tables)
+## Slide Speaker Notes (`350` Slides · Zero Commentary + Inline Quick Reference)
 
-All `350` Google Slides speaker notes (`Mod1_50Slides`–`Mod7_50Slides`) are pure 4-paragraph first-person read-aloud scripts with zero stage cues or facilitator commentary, paired in print with `7` Word companions linking each slide's read-aloud script to a 3-column **Key Element / Metric | Canonical Specification / Values | Chosen Rationale & Context** reference table:
+All `350` Google Slides speaker notes (`Mod1_50Slides`–`Mod7_50Slides`) combine `4` crisp first-person read-aloud paragraphs directly above an inline `--- QUICK REFERENCE (AT-A-GLANCE) ---` bullet block inside Presenter View—providing both natural top-to-bottom spoken delivery and instant metric/alternative lookup in one pane without a separate `.docx` window.
 
-| Module | Local `.docx` Companion | Google Drive Mirror |
-| :--- | :--- | :--- |
-| Mod 1 (`50` Slides) | [`Mod1_Slides_Speaker_Notes.docx`](./01_Mod1_Foundations_And_Economics/Mod1_Slides_Speaker_Notes.docx) | [Drive File](https://drive.google.com/file/d/1ypua_vi3Ij7wu397cfEb4TL02SzGc6cO/view) |
-| Mod 2 (`50` Slides) | [`Mod2_Slides_Speaker_Notes.docx`](./02_Mod2_Python_NumPy_Pandas_Viz/Mod2_Slides_Speaker_Notes.docx) | [Drive File](https://drive.google.com/file/d/1HvrQ8sOxkWfd7fAkaf1EdhIpfhMHwmy-/view) |
-| Mod 3 (`50` Slides) | [`Mod3_Slides_Speaker_Notes.docx`](./03_Mod3_Descriptive_Stats_Portfolio/Mod3_Slides_Speaker_Notes.docx) | [Drive File](https://drive.google.com/file/d/1Rf7J6_kLpTK4JHGvRrOFEF80A1cb2OlD/view) |
-| Mod 4 (`50` Slides) | [`Mod4_Slides_Speaker_Notes.docx`](./04_Mod4_Diagnostic_EDA_FeatureEng/Mod4_Slides_Speaker_Notes.docx) | [Drive File](https://drive.google.com/file/d/1mbtr6dtNa02sCQQtbyRAdHiCtLt4HIzv/view) |
-| Mod 5 (`50` Slides) | [`Mod5_Slides_Speaker_Notes.docx`](./05_Mod5_Spend_Forecasting_Regression/Mod5_Slides_Speaker_Notes.docx) | [Drive File](https://drive.google.com/file/d/12_avXGfhQItiP4pbkYW2DHtjjGcYW3fa/view) |
-| Mod 6 (`50` Slides) | [`Mod6_Slides_Speaker_Notes.docx`](./06_Mod6_Default_Risk_Classification/Mod6_Slides_Speaker_Notes.docx) | [Drive File](https://drive.google.com/file/d/1xIjxRA0vscu46mNj8eUbG8EMH5_iWJip/view) |
-| Mod 7 (`50` Slides) | [`Mod7_Slides_Speaker_Notes.docx`](./07_Mod7_Cardholder_Segmentation/Mod7_Slides_Speaker_Notes.docx) | [Drive File](https://drive.google.com/file/d/1gcXVVCEpkVFQ7_c_WS1wrlD2DFOrLIkR/view) |

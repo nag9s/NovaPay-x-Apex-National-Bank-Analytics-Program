@@ -100,7 +100,7 @@ for p in docx_files:
                 if h:
                     errors.append(f"DOCX {rel} T{ti}R{ri}C{ci}: {h}")
     n_imgs = sum(1 for k, v in doc.part.related_parts.items() if "image" in getattr(v, "content_type", ""))
-    if n_imgs == 0 and "29Q" not in rel and "Slides_Speaker_Notes" not in rel:
+    if n_imgs == 0 and "29Q" not in rel:
         errors.append(f"DOCX {rel}: expected images, found 0")
 
 # 3. Exported PowerPoint (.pptx)
