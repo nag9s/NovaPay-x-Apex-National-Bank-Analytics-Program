@@ -58,19 +58,15 @@ def render_html_drawer(note: dict) -> str:
     if is_prac:
         border_col = "#D97706"
         bg_col = "#FFFBEB"
-        summary_label = f"🎯 Instructor &amp; Learner Coaching Notes — Cell {cidx}: {title} (Concept Logic &amp; Sanity Checks — No Code Spoilers) · {timing}"
-        spoken_lbl = "Facilitator Briefing &amp; Coaching Script (Read-Aloud — No Spoilers)"
+        summary_label = f"🎯 Read-Aloud Coaching Notes &amp; Table — Cell {cidx}: {title} (No Spoilers) · {timing}"
+        spoken_lbl = "Read-Aloud Coaching Notes (No Spoilers)"
         stmt_hdr = ["Construct / Parameter Hint", "Concept Purpose", "Sanity Target &amp; Common Slip"]
-        out_lbl = "Expected Output Sanity Check"
-        room_lbl = "Bug Rescue &amp; Coaching Question"
     else:
         border_col = "#1A1F71"
         bg_col = "#F8FAFC"
-        summary_label = f"🎙️ Instructor Speaker Notes — Cell {cidx}: {title} ({timing})"
-        spoken_lbl = "Instructor Delivery Script (Detailed Read-Aloud Notes)"
-        stmt_hdr = ["Code Statement / Parameter", "What It Does", "Why Used &amp; Watchouts"]
-        out_lbl = "Console Output Interpretation"
-        room_lbl = "Room Check &amp; Bug Rescue"
+        summary_label = f"🎙️ Read-Aloud Speaker Notes &amp; Table — Cell {cidx}: {title} ({timing})"
+        spoken_lbl = "Read-Aloud Speaker Notes"
+        stmt_hdr = ["Code Statement / Metric", "What It Executes / Output", "Why Chosen &amp; Watchouts"]
 
     spoken_paras = [p.strip() for p in re.split(r"\n\s*\n", note["spoken"].strip()) if p.strip()]
     spoken_html_inner = "".join(f"<p style='margin:6px 0;'>{md_inline_to_html(p)}</p>" for p in spoken_paras)
@@ -84,13 +80,15 @@ def render_html_drawer(note: dict) -> str:
             f"<td style='border:1px solid #cbd5e1;padding:6px;vertical-align:top;width:36%;'>{md_inline_to_html(why)}</td>"
             "</tr>"
         )
-
-    diag_block = ""
-    if note.get("diagram_interp"):
-        diag_block = (
-            "<p style='margin:8px 0 4px 0;color:#0F766E;'><b>Visual &amp; Diagram Walkthrough:</b> "
-            f"{md_inline_to_html(note['diagram_interp'])}</p>"
-        )
+    out_row_lbl = "Expected Sanity Target" if is_prac else "Executed Output Summary"
+    out_row_note = "Target validation threshold (no spoilers)" if is_prac else "Reconciled seed=42 output benchmark"
+    rows_html.append(
+        "<tr style='background:#f8fafc;'>"
+        f"<td style='border:1px solid #cbd5e1;padding:6px;vertical-align:top;width:30%;'><b>{out_row_lbl}</b></td>"
+        f"<td style='border:1px solid #cbd5e1;padding:6px;vertical-align:top;width:34%;'>{md_inline_to_html(note['output_interp'])}</td>"
+        f"<td style='border:1px solid #cbd5e1;padding:6px;vertical-align:top;width:36%;'>{out_row_note}</td>"
+        "</tr>"
+    )
 
     block = (
         f"<details style='margin-top:10px;border:1px solid #cbd5e1;border-left:4px solid {border_col};"
@@ -110,9 +108,6 @@ def render_html_drawer(note: dict) -> str:
         "</tr></thead>\n"
         f"<tbody>{''.join(rows_html)}</tbody>\n"
         "</table>\n"
-        f"<p style='margin:6px 0;'><b>{out_lbl}:</b> {md_inline_to_html(note['output_interp'])}</p>\n"
-        f"{diag_block}"
-        f"<p style='margin:6px 0 2px 0;color:#991B1B;'><b>{room_lbl}:</b> {md_inline_to_html(note['room_check'])}</p>\n"
         "</div>\n</details>"
     )
     return block
@@ -321,48 +316,31 @@ def append_notebook_to_docx(doc: Document, rel: str, notes: list, is_crestpay_do
 
         add_spoken_script_box_docx(
             doc,
-            "Facilitator Briefing & Coaching Script (Read-Aloud — No Spoilers)"
+            "Read-Aloud Coaching Notes (No Spoilers)"
             if n.get("is_practice")
-            else "Instructor Delivery Script (Detailed Read-Aloud Notes)",
+            else "Read-Aloud Speaker Notes",
             n["spoken"],
             style="gold" if n.get("is_practice") else "navy",
         )
 
         stmt_rows = [[s, clean_prose_for_docx(w), clean_prose_for_docx(y)] for s, w, y in n["statements"]]
+        stmt_rows.append(
+            [
+                "Expected Sanity Target" if n.get("is_practice") else "Executed Output Summary",
+                clean_prose_for_docx(n["output_interp"]),
+                "Target validation threshold (no spoilers)" if n.get("is_practice") else "Reconciled seed=42 output benchmark",
+            ]
+        )
         tbl_hdr = (
             ["Construct / Parameter Hint", "Concept Purpose", "Sanity Target & Common Slip"]
             if n.get("is_practice")
-            else ["Code Statement / Parameter", "What It Executes", "Why Used & Common Pitfalls"]
+            else ["Code Statement / Metric", "What It Executes / Output", "Why Chosen & Common Pitfalls"]
         )
         dt.add_styled_table(doc, tbl_hdr, stmt_rows, col_widths=[2.05, 2.35, 2.60], font_size=8.4)
-
-        dt.add_body_para(
-            doc,
-            clean_prose_for_docx(n["output_interp"]),
-            bold_prefix=("Expected Sanity Target: " if n.get("is_practice") else "Console Output Interpretation: "),
-            space_before=3,
-            space_after=4,
-            size=9.5,
-        )
 
         if n.get("plot_file"):
             plot_path = f"{PLOTS_DIR}/{n['plot_file']}"
             dt.add_figure(doc, plot_path, f"Figure — Executed Plot from {fname} (Cell {cidx})", width_in=6.55)
-
-        if n.get("diagram_interp"):
-            dt.add_callout_box(
-                doc,
-                "Visual & Diagram Reading Guide",
-                clean_prose_for_docx(n["diagram_interp"]),
-                style="teal",
-            )
-
-        dt.add_callout_box(
-            doc,
-            "Bug Rescue & Coaching Check" if n.get("is_practice") else "Room Check & Bug Rescue",
-            clean_prose_for_docx(n["room_check"]),
-            style="red",
-        )
 
 
 def build_word_manuals():
@@ -437,11 +415,11 @@ def build_word_manuals():
         )
         dt.add_callout_box(
             doc,
-            "How to Use This Facilitator Companion",
+            "Reference Guide Structure (Zero Commentary + Tables)",
             (
-                "Pair this second-screen manual alongside Google Colab during live delivery. Every Pre-Read and Main Lab code cell includes "
-                "a spoken practitioner script, line-by-line parameter table (what each statement executes and common syntax pitfalls), exact executed output "
-                "benchmarks, high-resolution visual diagram reading guides, and targeted Socratic room checks."
+                "Pair this second-screen manual alongside Google Colab during delivery. Every Pre-Read and Main Lab code cell provides "
+                "pure first-person read-aloud speaker notes with zero facilitator commentary, paired directly with an executed code panel, "
+                "a structured Code Statement, Parameter & Output Reference Table, and executed figures."
             ),
             style="gold",
         )

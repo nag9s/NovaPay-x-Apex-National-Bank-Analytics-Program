@@ -265,7 +265,7 @@ NOTES = {
         'Volatility Trap',
         "Earlier we saw that Bessel's ddof=1 versus ddof=0 difference appeared tiny across 1,000 cardholders—just $3,545.12 versus $3,543.35, a $1.77 gap. Here is concrete proof from our actual 2025 monthly_portfolio_df slice showing exactly why omitting ddof=1 creates a material financial reporting error on small monthly series.\n\n"
         "When we slice the first twelve months of 2025 total_portfolio_spend—where sample size n equals 12—Pandas m25.std() divides squared deviations by n minus 1, or 11 degrees of freedom, returning $132,377.79 and matching Excel's =STDEV.S() identically. By contrast, calling bare NumPy np.std(m25) silently uses ddof=0 (dividing by 12 instead of 11) and returns $126,742.20—understating monthly revenue volatility by -4.26%, or $5,636 per month in missing risk sensitivity.\n\n"
-        "Adding ddof=1 explicitly inside NumPy snaps the figure right back to $132,377.79. Notice why Scikit-Learn's StandardScaler gets a pass despite using ddof=0 internally: StandardScaler scales training and test columns by the exact same constant ratio without altering model rankings or relative distances.\n\n"
+        "Adding ddof=1 explicitly inside NumPy snaps the figure right back to $132,377.79. By contrast, Scikit-Learn's StandardScaler works cleanly despite using ddof=0 internally because StandardScaler scales training and test columns by the exact same constant ratio without altering model rankings or relative distances.\n\n"
         "In Treasury reports, VaR limits, and statistical t-tests, however, forgetting ddof=1 is almost always why Python disagrees with Excel's STDEV.S—making explicit ddof=1 mandatory."
     ),
     39: (

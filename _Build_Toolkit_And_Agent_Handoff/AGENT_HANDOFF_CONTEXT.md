@@ -40,17 +40,26 @@
 | `Mod6_50Slides` | `10bn3vc5Tj70BkpddNCLeJUUhn61JLRBWHqMHQAvFyKE` | https://docs.google.com/presentation/d/10bn3vc5Tj70BkpddNCLeJUUhn61JLRBWHqMHQAvFyKE/edit |
 | `Mod7_50Slides` | `1NCPQwZWeslgEc9XhUjXBWNHP9p9K65_HcadhPk66be0` | https://docs.google.com/presentation/d/1NCPQwZWeslgEc9XhUjXBWNHP9p9K65_HcadhPk66be0/edit |
 
-### Word Notebook Companion Manuals (`drive_speaker_notes_ids.json`)
-- `Mod1_Notebook_Speaker_Notes.docx`: `1rTBWozjjmNN4JzyqRfjwbmk3BSjsOpUq`
-- `Mod2_Notebook_Speaker_Notes.docx`: `1jCFDoNBsFnLHuLuOCs9DnSivSQsjNmdG`
-- `Mod3_Notebook_Speaker_Notes.docx`: `1Ztjw-wPvhGslHT9IGyF_JYwQXYJ96Wzj`
-- `Mod4_Notebook_Speaker_Notes.docx`: `1_npiBHPzBnCFbpZDFGpgGLFO-cE4z9_3`
-- `Mod5_Notebook_Speaker_Notes.docx`: `112qUdvoy-26mXnLBX27sDpIav1iAyB-5`
-- `Mod6_Notebook_Speaker_Notes.docx`: `1_h1U5h438fVDSuTjoaG-dfzPI4JeWBqI`
-- `Mod7_Notebook_Speaker_Notes.docx`: `1fCY8wniYuquZtQX-oEv42NaHORhF0Z_L`
-- `CrestPay_Notebooks_Speaker_Notes.docx`: `1MHZ2-G48HUta6kVH8YWyN2qW8uOnBmr6`
+### Word Notebook & Slide Speaker Notes Companions (`drive_speaker_notes_ids.json`, `drive_slide_speaker_notes_ids.json`)
+- **Notebook Manuals (with embedded plot PNGs & structured 3-col code/output tables):**
+  - `Mod1_Notebook_Speaker_Notes.docx`: `1rTBWozjjmNN4JzyqRfjwbmk3BSjsOpUq`
+  - `Mod2_Notebook_Speaker_Notes.docx`: `1jCFDoNBsFnLHuLuOCs9DnSivSQsjNmdG`
+  - `Mod3_Notebook_Speaker_Notes.docx`: `1Ztjw-wPvhGslHT9IGyF_JYwQXYJ96Wzj`
+  - `Mod4_Notebook_Speaker_Notes.docx`: `1_npiBHPzBnCFbpZDFGpgGLFO-cE4z9_3`
+  - `Mod5_Notebook_Speaker_Notes.docx`: `112qUdvoy-26mXnLBX27sDpIav1iAyB-5`
+  - `Mod6_Notebook_Speaker_Notes.docx`: `1_h1U5h438fVDSuTjoaG-dfzPI4JeWBqI`
+  - `Mod7_Notebook_Speaker_Notes.docx`: `1fCY8wniYuquZtQX-oEv42NaHORhF0Z_L`
+  - `CrestPay_Notebooks_Speaker_Notes.docx`: `1MHZ2-G48HUta6kVH8YWyN2qW8uOnBmr6`
+- **Slide Companion Manuals (`50` Slides Each · Pure Read-Aloud Notes + Key Metrics/Alternatives Reference Tables):**
+  - `Mod1_Slides_Speaker_Notes.docx`: `1ypua_vi3Ij7wu397cfEb4TL02SzGc6cO`
+  - `Mod2_Slides_Speaker_Notes.docx`: `1HvrQ8sOxkWfd7fAkaf1EdhIpfhMHwmy-`
+  - `Mod3_Slides_Speaker_Notes.docx`: `1Rf7J6_kLpTK4JHGvRrOFEF80A1cb2OlD`
+  - `Mod4_Slides_Speaker_Notes.docx`: `1mbtr6dtNa02sCQQtbyRAdHiCtLt4HIzv`
+  - `Mod5_Slides_Speaker_Notes.docx`: `12_avXGfhQItiP4pbkYW2DHtjjGcYW3fa`
+  - `Mod6_Slides_Speaker_Notes.docx`: `1xIjxRA0vscu46mNj8eUbG8EMH5_iWJip`
+  - `Mod7_Slides_Speaker_Notes.docx`: `1gcXVVCEpkVFQ7_c_WS1wrlD2DFOrLIkR`
 
-*(Exact File IDs for all 28 `.ipynb` files are stored in `sync_notes_to_drive.py`, and all 17 `.docx`/`.xlsx`/`.csv` IDs are in `sync_all_drive_deliverables.py`.)*
+*(Exact File IDs for all 28 `.ipynb` files are stored in `sync_notes_to_drive.py`, all 7 Slide `.docx` IDs in `drive_slide_speaker_notes_ids.json`, and all 17 `.docx`/`.xlsx`/`.csv` IDs in `sync_all_drive_deliverables.py`.)*
 
 ---
 
@@ -82,11 +91,12 @@ cp -r /home/antigravity/nag9s/NovaPay-x-Apex-National-Bank-Analytics-Program/_Bu
 
 ### Core Pipeline Scripts
 1. **Notebook Speaker Notes (`150` Collapsed HTML `<details>` Drawers + `8` Word Companion Manuals):**
-   - `build_notebook_speaker_notes.py` + `speaker_notes_lib/` (`__init__.py`, `notes_mod1_2.py`, `notes_mod3_4.py`, `notes_mod5_7.py`, `notes_crestpay.py`, `notes_crestpay_practice.py`, `notes_crestpay_solutions.py`).
-   - Run `/home/antigravity/.venv/bin/python /home/antigravity/work/build_notebook_speaker_notes.py` to idempotently update all `28` `.ipynb` files (via `<!-- INSTRUCTOR_NOTES_START -->`..`<!-- INSTRUCTOR_NOTES_END -->`, `0` cell index shifts) and rebuild all `8` `.docx` manuals.
+   - `build_notebook_speaker_notes.py` + `clean_speaker_notes_lib.py` + `speaker_notes_lib/` (`__init__.py`, `notes_mod1_2.py`, `notes_mod3_4.py`, `notes_mod5_7.py`, `notes_crestpay.py`, `notes_crestpay_practice.py`, `notes_crestpay_solutions.py`).
+   - Run `/home/antigravity/.venv/bin/python /home/antigravity/work/build_notebook_speaker_notes.py` to idempotently update all `28` `.ipynb` files (via `<!-- INSTRUCTOR_NOTES_START -->`..`<!-- INSTRUCTOR_NOTES_END -->`, `0` cell index shifts) and rebuild all `8` `.docx` manuals under the Zero-Commentary + Reference Tables standard (`Executed Output Summary` folded into the 3-column table).
    - Sync to Drive via `/home/antigravity/.venv/bin/python -u /home/antigravity/work/sync_notes_to_drive.py` (includes `3.6s` spacing + automatic backoff for Drive rate limits).
-2. **Google Slides (`Mod1_50Slides`–`Mod7_50Slides` + `.pptx` / `.pdf` Exports):**
-   - Speaker note dictionaries (`50` × 4-paragraph verbatim read-aloud scripts each): `mod1_notes.py` through `mod7_notes.py`.
+2. **Google Slides (`Mod1_50Slides`–`Mod7_50Slides`, `.pptx` / `.pdf` Exports & `7` Slide Speaker Notes `.docx` Companions):**
+   - Speaker note dictionaries (`50` × 4-paragraph zero-commentary read-aloud scripts each): `mod1_notes.py` through `mod7_notes.py`, cross-slide patchers `cross_slide_*.py`, and zero-commentary verifier/patcher `polish_slide_notes_zero_commentary.py`.
+   - Rebuild the `7` `Mod1–Mod7_Slides_Speaker_Notes.docx` print companions via `/home/antigravity/.venv/bin/python /home/antigravity/work/build_slide_speaker_notes_docx.py` and sync them to Drive via `/home/antigravity/.venv/bin/python -u /home/antigravity/work/sync_slide_notes_docx_to_drive.py`.
    - Slide deck generators & theme: `pptx_theme.py`, `mod1_slides_core.py`..`mod7_slides_core.py`, `mod1_slides_buffer.py`..`mod7_slides_buffer.py`.
    - Live Google Slides updater & exporter: `update_gslides_final.py` (validates `350` scripts, pushes speaker notes + body edits via `gslides mutate raw-batch`, updates `gslides_cache/Mod1..7.json`), `apply_cross_slide_upgrades.py` + `cross_slide_mod1.py` / `cross_slide_mod2_4.py` / `cross_slide_mod5_7.py` (idempotent cross-slide body/table/notes comparative rationale applicator + preflight), `export_all_7_decks.py` (exports all `7` `.pptx` + `7` `.pdf` decks back into the repo), `update_slides_images.py` (chart image replacements), `verify_gslides_deck.py`.
 3. **High-DPI Charts (`charts_mod1..7/`, `charts_master_fixed/`, `charts_p12/`, `preread*.png`):**
@@ -94,26 +104,26 @@ cp -r /home/antigravity/nag9s/NovaPay-x-Apex-National-Bank-Analytics-Program/_Bu
 4. **Word Manuals, Certification Bank & Sync:**
    - `docx_theme.py`, `build_deep_coursebook_and_phase3.py`, `align_docs_alternatives.py` (idempotent comparative Method & Metric Selection Contracts for `Phase1`, `Phase2`, and `Master_Instructor_Binder`), `reconcile_remaining_docx.py`, `upgrade_coursebook.py`, `upgrade_instructor_kit.py`, `upgrade_phase_docs_and_ops.py`, `reconcile_exams_and_roadmap.py`, `build_start_here_batch.py`, `sync_all_drive_deliverables.py`.
 5. **Mandatory Verification Gates (Run Before Every Commit/Push):**
-   - `final_end_to_end_audit.py` — Audits all `28` `.ipynb`, `23` `.docx`, `7` `.pptx`, `7` cached `gslides_cache/Mod*.json` decks, `.csv`, `.xlsx`, `.md` (`0` errors required).
+   - `final_end_to_end_audit.py` — Audits all `28` `.ipynb`, `30` `.docx` (`15` Speaker Notes `.docx` + `15` Playbooks/Coursebooks/Assessments), `7` `.pptx`, `7` cached `gslides_cache/Mod*.json` decks, `.csv`, `.xlsx`, `.md` (`0` errors required).
    - `validate_repo_links.py` — Checks every relative link and Colab URL across all `.md` and `.ipynb` files (`0` broken links required).
 
 ---
 
 ## 4. Non-Negotiable Quality Standards & Going-Forward Sync Protocol
 
-1. **Uniform Speaker Notes Standard Across ALL `500` Notes (`350` Slides + `150` Notebook Scripts):**
+1. **Uniform Zero-Commentary + Reference Tables Speaker Notes Standard Across ALL `500` Notes (`350` Slides + `150` Notebook Scripts):**
    - Applies uniformly to **every single slide (`50 / 50` per deck across `Mod1`–`Mod7`, covering both Core `1–35` AND Buffer `36–50`)** and **every single code cell (`150 / 150` across all `28` notebooks)**.
-   - **Voice & Style:** Crisp **Solution Architect / Principal Data Scientist** first-person verbatim read-aloud prose (`"We calculate..."`, `"On Apex National Bank's portfolio..."`). Never write third-person running commentary, stage directions, or instructor imperatives (`"Point out..."`, `"Verify..."`, `"Notice..."`, `"Check..."`, `"Inspect..."`, `"Scan down..."`, `"Ask the room..."`, `"SAY:/SHOW:/ASK:"`).
-   - **Verified Structure & Length Benchmarks:** Strictly **`4` `\n\n`-separated paragraphs** across all `500 / 500` entries:
-     - **Slides (`350` total):** `152–292` words (avg **`202+` words**), `>= 1,180` chars per slide (`Mod1`–`Mod7` updated notes `>= 1,230` chars). Enforce hard validation floor of `>= 4` paragraphs, `>= 150` words, and `>= 1,180` chars. Use **zero raw Markdown backticks** (`` ` ``) and **zero `**`** markers in Google Slides notes.
-     - **Notebooks (`150` total across `28` `.ipynb` + `8` Word manuals):** `189–401` words (avg **`269.0` words**), `1,480–3,340` chars per spoken script, paired with intact quick-reference Statement tables, Output/Visual guides, and Room Checks.
+   - **Pure First-Person Read-Aloud Prose + Zero Commentary:** Use crisp **Solution Architect / Principal Data Scientist** spoken narration (`"We calculate..."`, `"On Apex National Bank's portfolio..."`). **NEVER** include facilitator commentary blocks (`ROOM CHECK & BUG RESCUE`, `Visual & Diagram Reading Guide`, `Console Output Interpretation`), third-person stage directions, or instructor imperatives (`Read`, `Study`, `Compare`, `Start`, `Walk`, `Look`, `Watch`, `Scan`, `Notice`, `Verify`, `Check`, `Inspect`, `Observe`, `Examine`, `Review`, `Stepping`, `Visualizing`, `Trace`, `Remember`, `Keep`, `Consider`, `Ask`, `Tell`, `Point out`, `Remind`, `Have learners`, `Be careful`, `Do not`, `Don't`, `Think carefully`, `Compute`, `SAY:`, `SHOW:`, `ASK:`). All `500 / 500` scripts must yield `0` hits on `clean_speaker_notes_lib.UNIFIED_CUE`.
+   - **Verified Structure, Reference Tables & Length Benchmarks:** Strictly **`4` `\n\n`-separated paragraphs** across all `500 / 500` entries:
+     - **Slides (`350` live Google Slides + `7` `Mod1–Mod7_Slides_Speaker_Notes.docx` Print Companions):** Pure 4-paragraph spoken scripts (`>= 4` paragraphs, `>= 150` words, `>= 1,180` chars, **zero raw Markdown backticks** `` ` `` and **zero `**`** markers in Google Slides notes), paired in print (`Mod1–Mod7_Slides_Speaker_Notes.docx`) with a 50-slide quick navigation index and per-slide 3-column reference tables (`Key Element / Metric` | `Canonical Specification / Values` | `Chosen Rationale & Context`).
+     - **Notebooks (`150` `<details>` drawers across `28` `.ipynb` + `8` `*Notebook_Speaker_Notes.docx`):** Pure 4-paragraph read-aloud scripts (`188–400+` words, `>= 4` paragraphs), paired directly with a clean 3-column reference table (`Code Statement / Metric` | `What It Executes / Output` | `Why Chosen & Common Pitfalls`) whose final structured row captures the **`Executed Output Summary`** (for Pre-Read/Main/Solutions) or **`Expected Sanity Target`** (for CrestPay Practice, with spoilers excluded).
 2. **Case Study Continuity & Layout Discipline:** Keep each module deck at exactly **`50` slides** (`Mod*_50Slides`), preserve `CASE STUDY • ...` eyebrows and `Slide 2` `CASE STUDY ROUTE` banners, and visually inspect LibreOffice/PDF PNG renders whenever modifying tables, charts, or slide text.
 3. **Protect Practice Notebooks:** Never reveal solution code or verbatim `# TODO` answers inside `09_Practice_And_Solutions_CrestPay/Practice_Notebooks/` or its Practice coaching notes (`"is_practice": True`).
 4. **Never Store Credentials:** Keep API tokens and OAuth files strictly outside Git and Drive (`final_end_to_end_audit.py` + secret regex scans must return `0` hits).
 5. **Mandatory Going-Forward Dual-Sync Protocol (Every Task):**
    - Preserve every Drive & Google Slides ID via in-place updates (`gdrive mutate update <FILE_ID>`, `gslides mutate raw-batch <PRES_ID>`).
    - After ANY edit to slides, notebooks, Word guides, or source scripts, **always sync all mirrors before finishing**:
-     1. **Slides:** Update Google Slides (`update_gslides_final.py` / `apply_cross_slide_upgrades.py`) → refresh `gslides_cache/Mod1..7.json` → re-export `.pptx` & `.pdf` (`export_all_7_decks.py`).
+     1. **Slides & Slide Print Manuals:** Update Google Slides (`update_gslides_final.py` / `apply_cross_slide_upgrades.py` / `polish_slide_notes_zero_commentary.py`) → refresh `gslides_cache/Mod1..7.json` → re-export `.pptx` & `.pdf` (`export_all_7_decks.py`) → rebuild & sync `Mod1–Mod7_Slides_Speaker_Notes.docx` (`build_slide_speaker_notes_docx.py` + `sync_slide_notes_docx_to_drive.py`).
      2. **Notebooks & Word Docs:** Run `build_notebook_speaker_notes.py` + `sync_notes_to_drive.py` and `sync_all_drive_deliverables.py` (plus `build_start_here_batch.py` + `gdocs mutate batch` for Roadmap Doc `1sNOS0H45TGHXhwbZElRAujF1CdiamE_hNla1vgkTqj0`).
      3. **Build Toolkit:** Copy changed scripts/docs into `_Build_Toolkit_And_Agent_Handoff/` and sync Drive folder `1OpE7e7G8Tg_4wz9JtxHjbOxsxCz-ttGG` cleanly via `upload_handoff_to_drive.py`.
      4. **Audits & Git Push:** Pass `final_end_to_end_audit.py` + `validate_repo_links.py` (`0` errors) and push cleanly to `origin/main`.
@@ -121,7 +131,7 @@ cp -r /home/antigravity/nag9s/NovaPay-x-Apex-National-Bank-Analytics-Program/_Bu
    - Before ending **every substantive conversation**, ALWAYS update `_Build_Toolkit_And_Agent_Handoff/AGENT_HANDOFF_CONTEXT.md` and `_Build_Toolkit_And_Agent_Handoff/NEXT_AGENT_PROMPT.md` with the latest workspace state, verified timestamps/commit IDs, design decisions, user preferences, and open/next steps.
    - Sync both files into `/home/antigravity/work/`, run `final_end_to_end_audit.py` + `validate_repo_links.py`, execute `upload_handoff_to_drive.py` (updating `AGENT_HANDOFF_CONTEXT.md`, `NEXT_AGENT_PROMPT.md`, and `_Build_Toolkit_And_Agent_Handoff.zip` in place on Google Drive folder `1OpE7e7G8Tg_4wz9JtxHjbOxsxCz-ttGG`), and commit + push to `origin/main` so any future agent can resume seamlessly across token limits or new threads.
 7. **Cross-Slide "Why This Choice vs. Alternatives" Narrative Standard (`Mod1`–`Mod7`):**
-   - Never restrict metric, model, or engineering rationale solely to an overview slide (such as Slide 2). Across **all relevant slides and 4-paragraph read-aloud speaker notes**, explain both **why** the selected technique/metric fits the P&L and regulatory mandate AND **why competing alternatives mislead or fail**:
+   - Never restrict metric, model, or engineering rationale solely to an overview slide (such as Slide 2). Across **all relevant slides and 4-paragraph read-aloud speaker notes**, explain both **why** the selected technique/metric fits the P&L or regulatory mandate AND **why competing alternatives mislead or fail**:
      - **CFO Spend (`LassoCV`, `R² = 0.9811`, `RMSE = $447`, `WAPE = 7.31%`):** Contrast why `L1` Lasso solves collinearity (`r = +0.999`, `VIF = 15.19`) cleanly; why `R²` alone is unitless and inflates on extra columns; why `RMSE` penalizes large VIP forecast misses harder than `MAE ($358)` alone; and why `MAPE` breaks near `$0` dormant accounts (`WAPE` safeguard).
      - **CRO Risk (`Logistic Regression`, `ROC-AUC = 0.8478`, `-53.0%` loss cut):** Contrast why plain `Accuracy` fails catastrophically under `$5,000 FP vs. $150 FN` (`33.3×`) asymmetry and `~3%` real-world prime base rates (`97%` dummy accuracy, `0%` defaults caught); why `ROC-AUC` separates ranking quality from policy cutoff tuning (`0.50 → 0.80`); and why `PR-AUC (0.9123)` + `Brier (0.1367)` + `SR 11-7 / ECOA` transparency matter alongside `Random Forest (d=6)`.
      - **CMO Personas (`K-Means K=4`, `Silhouette = 0.5672`, `ARI = 0.9946`, `PSI`):** Contrast why supervised metrics (`Accuracy`, `R²`) do not apply during training; why unscaled clustering collapses (`ARI = 0.5404`); why raw minimum `Inertia (SSE)` trivially favors `K=N`; and why blindly maximizing `Silhouette` (`K=2 = 0.6398`) merges distinct behavioral tribes, whereas pairing `Silhouette (0.5672)` + `-65.0%` Elbow knee + `ARI` + `PSI` produces actionable segments.
@@ -132,12 +142,12 @@ cp -r /home/antigravity/nag9s/NovaPay-x-Apex-National-Bank-Analytics-Program/_Bu
 
 ## 5. Current Completed Snapshot (As of `2027-01-02`)
 
-- **Cross-Slide "Why This Choice vs. Alternatives" Rollout (`Mod1`–`Mod7`) — COMPLETE & LIVE:**
-  - Applied idempotently across all `7` live Google Slides decks (`Mod1_50Slides`–`Mod7_50Slides`) via `apply_cross_slide_upgrades.py`: **`334 / 350` slides (`Mod1 48`, `Mod2 48`, `Mod3 49`, `Mod4 44`, `Mod5 49`, `Mod6 50`, `Mod7 46`)** now explicitly weave chosen methods/metrics vs. rejected alternatives across Slide 2 mandate cards (`Why Not Alternatives:`), bottom callouts, tables, and 4-paragraph speaker notes (`123` notes rewritten in `mod1_notes.py`–`mod7_notes.py`, all `350/350` verified with `0` stage cues and `0` markdown).
-  - **Table & Metric Parity Fixes Applied:** Reconciled `Mod5 S05` 6-model table (`12` cells aligned 100% with NB05/Coursebook Table 10, including Ridge `0.9809`, Lasso `Adj R² = 0.9802`, ElasticNet `α=0.01 / l1=0.95`, and Clean OLS Max `$6,566`), fixed `Mod5 S16` (`VIF=15.19 twin split + Adj 0.9802`) and `S19` (`0.9802`), updated `$6,496 -> $6,566` across `Mod4`/`Mod5`, and verified `Mod7 S10/S15` exact WCSS drops (`-49.7% → -30.2% → -17.6%`, `CH=2,424.8`, `DB=0.6309`).
-  - Re-exported all `14` `.pptx` and `.pdf` slide decks (`Mod1_50Slides`–`Mod7_50Slides`) into GitHub.
-- **Coursebook, Textbooks & Binder Alignment — COMPLETE & SYNCED:**
-  - Updated `Master_Coursebook_Ch0_Ch7_Unified.docx` (§7.3 Cross-Module Selection Contract, preserving audit `Table 12` index), `Phase3_Ch3_NovaPay_Apex_Textbook_v2.docx` (§3.6), `Phase1_Ch0_Ch1_NovaPay_Apex_Textbook.docx` (§1.7), `Phase2_Ch2_NovaPay_Apex_Textbook.docx` (§2.10), and `Master_Instructor_Binder_Mod1_Mod7.docx` (§3), and synced deliverables in place on Google Drive.
-- **Visual & Programmatic Verification:** Rendered modified slides (`Mod1`–`Mod7`) and `.docx` tail pages (`libreoffice` + `pdftoppm`) and visually confirmed clean layout with zero clipping/overlap; `final_end_to_end_audit.py` + `validate_repo_links.py` passed with **`0` errors** (`28` notebooks, `23` `.docx`, `7` `.pptx`, `7` cached Google Slides JSONs).
-- **Project & GitHub Push Environment Active:** Conversation moved into Project `NovaPay x Apex National Bank Analytics Program` (`f64eb083-a578-41de-bc64-b41ff0e3e6be`) with `nag9s/NovaPay-x-Apex-National-Bank-Analytics-Program` attached (`github/repo`), enabling full clone/pull/push automation (`origin/main` updated live starting from `d1f5b78`). Ready cleanly for any follow-on requests!
+- **Zero-Commentary Speaker Notes + Reference Tables Overhaul (All `500` Scripts + `15` Word Manuals) — COMPLETE & SYNCED:**
+  - Stripped all facilitator commentary blocks (`ROOM CHECK & BUG RESCUE`, `Visual & Diagram Reading Guide`, `Console Output Interpretation` prose) and all imperative stage cues (`Read`, `Study`, `Compare`, `Start`, `Walk`, `Look`, `Watch`, `Inspect`, `Verify`, `Check`, `Remember`, `Keep`, etc.) across all `150` scripts in `speaker_notes_lib/` (`clean_speaker_notes_lib.py` -> `min_words=188`, `avg=268.7`, `0` para errors, `0` `UNIFIED_CUE` hits) and all `15` remaining subtle cues across `13` live slides (`Mod1 S27`, `Mod2 S28`, `Mod3 S38`, `Mod5 S11/S21`, `Mod6 S03/S10/S17/S31`, `Mod7 S10/S30/S42/S44` via `polish_slide_notes_zero_commentary.py` -> `0/350` hits).
+  - Rebuilt all `28` `.ipynb` collapsed `<details>` drawers and all `8` `*Notebook_Speaker_Notes.docx` guides via `build_notebook_speaker_notes.py`, folding executed outputs into a structured `Executed Output Summary` / `Expected Sanity Target` final row inside each 3-column reference table (`CrestPay` Practice remains spoiler-free).
+  - Generated and Drive-synced **`7` new `Mod1_Slides_Speaker_Notes.docx`–`Mod7_Slides_Speaker_Notes.docx` print companions** (`build_slide_speaker_notes_docx.py` + `sync_slide_notes_docx_to_drive.py`), pairing all `350` pure read-aloud slide scripts with 50-slide quick navigation indexes and structured 3-column `Key Element / Metric | Canonical Specification / Values | Chosen Rationale & Context` tables.
+  - Re-exported all `6` modified decks (`Mod1, Mod2, Mod3, Mod5, Mod6, Mod7` `.pptx` & `.pdf`), updated `sync_notes_to_drive.py` (`36/36` Drive updates), `README.md`, and `00_START_HERE_Program_Roadmap.md`.
+- **Previously Completed Cross-Slide Rationale & Textbook Alignment (`Mod1`–`Mod7`) — COMPLETE & LIVE:**
+  - `334 / 350` slides (`Mod1`–`Mod7`) weave chosen-vs-rejected rationales across Slide 2 cards, callouts, matrices, and speaker notes, aligned across Coursebook §7.3, Ch. 1–3 Textbooks (§1.7, §2.10, §3.6), and Instructor Binder §3.
+- **Visual & Programmatic Verification:** Visibly verified LibreOffice/PDF PNG renders of updated `Mod1`/`Mod5` Slide and Notebook `.docx` guides; updated `final_end_to_end_audit.py` to support `Slides_Speaker_Notes` companions cleanly and passed `final_end_to_end_audit.py` + `validate_repo_links.py` with **`0` errors** (`28` notebooks, `30` `.docx`, `7` `.pptx`, `7` cached Google Slides JSONs). Ready cleanly for any follow-on requests!
 

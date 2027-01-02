@@ -76,7 +76,7 @@ NOTES = {
         'MAE, RMSE',
         'Choosing how to express dollar forecast errors in Treasury memos requires understanding why MSE is rejected for executive reporting and why RMSE plus MAE outperform single-metric summaries. While OLS optimizes Sum of Squared Residuals mathematically for smooth convexity, raw MSE on Champion LassoCV prints near 200,000 squared dollars—an unreadable unit unsuitable for board decks.\n\n'
         'Taking the square root restores executive currency at $447 RMSE alongside $358 MAE and $1,195 Max Error. Critically, MAE treats ten $100 errors identically to one $1,000 error, whereas RMSE squares residuals before averaging—penalizing a $1,000 miss four times as heavily as a $500 miss so catastrophic VIP deviations never hide behind median-like typical error.\n\n'
-        'Inspecting the RMSE-to-MAE ratio acts as an instant outlier radar compared against MAE alone: Simple OLS widens that ratio to 1.93x ($1,578 versus $817) because extreme spenders trigger a $13,901 max miss, whereas Champion LassoCV compresses the ratio down to 1.25x ($447 versus $358).\n\n'
+        'Tracking the RMSE-to-MAE ratio acts as an instant outlier radar compared against MAE alone: Simple OLS widens that ratio to 1.93x ($1,578 versus $817) because extreme spenders trigger a $13,901 max miss, whereas Champion LassoCV compresses the ratio down to 1.25x ($447 versus $358).\n\n'
         'Reporting RMSE ($447), MAE ($358), and Max Error ($1,195) together gives Finance both typical accuracy and tail safety—outperforming un-winsorized MSE and naive MAE-only scorecards.'
     ),
     12: (
@@ -144,7 +144,7 @@ NOTES = {
     ),
     21: (
         '4-Panel LINE',
-        'Walking through all four live diagnostic charts on our 200 unseen holdout accounts clears Champion LassoCV at alpha = 11.94 under complete SR 11-7 L.I.N.E. scrutiny. On the Residuals versus Fitted plot, points span smoothly from $1,000 Dormant predictions past $15,000 VIP predictions while hugging the zero horizontal line with no arched curvature, proving Linearity holds without extra polynomial terms.\n\n'
+        'All four live diagnostic charts on our 200 unseen holdout accounts clears Champion LassoCV at alpha = 11.94 under complete SR 11-7 L.I.N.E. scrutiny. On the Residuals versus Fitted plot, points span smoothly from $1,000 Dormant predictions past $15,000 VIP predictions while hugging the zero horizontal line with no arched curvature, proving Linearity holds without extra polynomial terms.\n\n'
         'Second, vertical residual dispersion remains practically constant from low spenders right up through high spenders rather than flaring outward into a widening megaphone. Quantitatively, our notebook audit measures a near-zero Residual Mean of -$3.66 and an Equal Variance Hi/Lo standard-deviation ratio of 0.90x ($471.29 on the lower half versus $424.58 on the upper half), confirming Homoscedastic Equal Variance around RMSE = $447.\n\n'
         'Third, plotting residuals in sequence across holdout indices 0 through 199 shows stationary white noise bouncing symmetrically above and below zero, validating error Independence. Fourth, Normal Q-Q quantiles track the 45-degree Gaussian diagonal cleanly with near-zero skew (-0.017), placing 67.5% of holdout errors within plus or minus 1 RMSE and 95.5% within plus or minus 2 RMSE.\n\n'
         "Finally, Champion Lasso's RMSE-to-MAE ratio of 1.25x ($447 over $358) aligns almost identically with theoretical Gaussian constant 1.2533, securing SR 11-7 conceptual soundness approval."

@@ -283,7 +283,7 @@ MOD5_NOTES_UPDATES = {
         "MAE, RMSE",
         "Choosing how to express dollar forecast errors in Treasury memos requires understanding why MSE is rejected for executive reporting and why RMSE plus MAE outperform single-metric summaries. While OLS optimizes Sum of Squared Residuals mathematically for smooth convexity, raw MSE on Champion LassoCV prints near 200,000 squared dollars—an unreadable unit unsuitable for board decks.\n\n"
         "Taking the square root restores executive currency at $447 RMSE alongside $358 MAE and $1,195 Max Error. Critically, MAE treats ten $100 errors identically to one $1,000 error, whereas RMSE squares residuals before averaging—penalizing a $1,000 miss four times as heavily as a $500 miss so catastrophic VIP deviations never hide behind median-like typical error.\n\n"
-        "Inspecting the RMSE-to-MAE ratio acts as an instant outlier radar compared against MAE alone: Simple OLS widens that ratio to 1.93x ($1,578 versus $817) because extreme spenders trigger a $13,901 max miss, whereas Champion LassoCV compresses the ratio down to 1.25x ($447 versus $358).\n\n"
+        "Tracking the RMSE-to-MAE ratio acts as an instant outlier radar compared against MAE alone: Simple OLS widens that ratio to 1.93x ($1,578 versus $817) because extreme spenders trigger a $13,901 max miss, whereas Champion LassoCV compresses the ratio down to 1.25x ($447 versus $358).\n\n"
         "Reporting RMSE ($447), MAE ($358), and Max Error ($1,195) together gives Finance both typical accuracy and tail safety—outperforming un-winsorized MSE and naive MAE-only scorecards."
     ),
     16: (
@@ -644,7 +644,7 @@ MOD6_NOTES_UPDATES = {
         "ROC-AUC Discrimination",
         "Before we unpack the equations behind each algorithm, let's take in the full executive comparison across our 250 unseen test accounts—173 Good payers and 77 actual defaults at random seed 42. On the left ROC curve plotting True Positive Rate against False Positive Rate across all cutoffs, scaled Logistic Regression bows closest to the ideal upper-left corner to beat every challenger at 0.8478 ROC-AUC, 0.9123 PR-AUC, and a 0.1367 Brier calibration score.\n\n"
         "Ranking behind Logistic Regression, our 200-tree depth-6 Random Forest ensemble achieves 0.8180 ROC-AUC, followed by our GridSearchCV depth-4 pruned Decision Tree at 0.7859 ROC-AUC. Meanwhile, the unconstrained depth-15 tree collapses to 0.6593 ROC-AUC—proving why rejecting unpruned memorization is non-negotiable despite its 100% training score.\n\n"
-        "On the right expected-loss curve built from those exact 0.8478 Logistic Regression probabilities, notice how threshold optimization decouples from model ranking: ROC-AUC stays invariant at 0.8478 regardless of where Risk sets the cutoff.\n\n"
+        "On the right expected-loss curve built from those exact 0.8478 Logistic Regression probabilities, showing clearly how threshold optimization decouples from model ranking: ROC-AUC stays invariant at 0.8478 regardless of where Risk sets the cutoff.\n\n"
         "Rejecting Scikit-Learn's naive 0.50 cutoff in favor of our cost-tuned 0.80 gate cuts expected charge-offs and foregone fees smoothly by 53.0%, dropping from $132,850 down to $62,500 across 250 underwriting decisions."
     ),
     6: (
@@ -656,7 +656,7 @@ MOD6_NOTES_UPDATES = {
     ),
     10: (
         "Approval Cutoffs",
-        "Walking across approval cutoffs from 0.50 through 0.80 bridges pure Bayesian decision theory into practical retail-credit underwriting policy—showing why both naive 0.50 defaults and extreme theoretical cutoffs fail in commercial banking. Solving where expected default cost (1 - p*) times $5,000 equals foregone margin p* times $150 gives p* = 5,000 / 5,150, or 0.9709.\n\n"
+        "Evaluating approval cutoffs from 0.50 through 0.80 bridges pure Bayesian decision theory into practical retail-credit underwriting policy—showing why both naive 0.50 defaults and extreme theoretical cutoffs fail in commercial banking. Solving where expected default cost (1 - p*) times $5,000 equals foregone margin p* times $150 gives p* = 5,000 / 5,150, or 0.9709.\n\n"
         "In live retail banking, nobody enforces a rigid 97.1% survival floor across an entire card book: rejecting virtually everyone outside ultra-affluent NovaPay Infinite tiers would starve account acquisition, interchange volume, and household cross-sell.\n\n"
         "Conversely, leaving Scikit-Learn's blind 0.50 cutoff untouched hemorrhages $132,850 across 26 approved defaults. Our empirical sweep across 250 test accounts shows sharp capital savings across practical cutoffs: expected loss falls from $132,850 at 0.50, to $123,450 at 0.60, down to $89,800 at 0.70, and reaches $62,500 at 0.80—delivering 53.0% loss savings ($70,350) while keeping 134 healthy accounts approved.\n\n"
         "That curve translates cleanly into Apex's three-lane policy: P(Good) >= 0.80 earns instant approval (8.21% segment default across 134 cards), [0.50, 0.80) routes 46 cards to starter limits or manual review (32.61% risk), and < 0.50 declines cleanly (72.86% risk)."
@@ -989,7 +989,7 @@ MOD7_NOTES_UPDATES = {
     10: (
         "Elbow Method",
         "Choosing cluster count K without outcome labels starts with the Elbow Method, which plots Within-Cluster Sum of Squares Inertia across candidate counts K equals 2 through 8 to find optimal parsimony. Analysts must reject selecting K simply by minimizing raw Inertia, because every extra centroid shrinks cluster radii monotonically until K equals N—1,000 isolated single-card clusters—hits a useless Inertia of 0.0.\n\n"
-        "Instead, we track marginal percentage reductions along the WCSS curve to pinpoint the structural knee where compactness gains flatten out. Stepping from K=2 at 1,718.4 Inertia down to K=3 at 863.9 cuts WCSS by 49.7%, and stepping to K=4 at 602.1 slices another 30.2% off remaining scatter—delivering a decisive 65.0% cumulative reduction across four clusters.\n\n"
+        "Instead, we track marginal percentage reductions along the WCSS curve to pinpoint the structural knee where compactness gains flatten out. Moving from K=2 at 1,718.4 Inertia down to K=3 at 863.9 cuts WCSS by 49.7%, and stepping to K=4 at 602.1 slices another 30.2% off remaining scatter—delivering a decisive 65.0% cumulative reduction across four clusters.\n\n"
         "Immediately past K=4, diminishing returns flatten the slope sharply: adding a fifth cluster trims only 17.6% down to 495.9, while K=6 through 8 shrink by just 9.4%, 7.2%, and 7.5% as arbitrary cuts fracture cohesive tribes.\n\n"
         "Because smooth curves alone can look subjective rather than decisive, banking teams never rely on a naked Elbow plot—combining this K=4 bend with our global Calinski-Harabasz peak of 2,424.8 and 0.5672 Silhouette."
     ),

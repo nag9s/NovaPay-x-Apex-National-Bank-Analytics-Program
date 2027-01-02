@@ -20,25 +20,25 @@ You are taking over maintenance and continued enhancement of the turnkey 16-hour
 
 ### 2. Strict Single Source of Truth & Authoring Rules
 - **Canonical Metrics:** Every chart, slide, notebook, `.docx`, and speaker note MUST strictly match the `seed=42` Set-B figures documented in `_Build_Toolkit_And_Agent_Handoff/AGENT_HANDOFF_CONTEXT.md` (zero legacy drift, zero forbidden brand mentions).
-- **Speaker Notes Standard (UNIFORM Across ALL `350` Slides + ALL `150` Notebook Scripts):**
+- **Speaker Notes Standard (Zero-Commentary + Reference Tables Across ALL `350` Slides + ALL `150` Notebook Scripts):**
   - Applies identically to **every slide (`50/50` per deck, covering both `1–35` Core AND `36–50` Buffer)** and **every code cell (`150/150` across all `28` notebooks)**.
   - Write **strictly `4` paragraphs** (`\n\n`-separated) of crisp, natural **Solution Architect / Principal Data Scientist first-person read-aloud prose** (`"We calculate..."`, `"On Apex National Bank's portfolio..."`).
-  - Target `180–280` words (`>= 1,180` characters per slide; `189–401` words / `1,480–3,340` chars per notebook spoken script). Dense Python-expression slides (such as `Mod 2 S47`) must never dip below `150` words and `>= 1,180` chars.
-  - **NEVER** include third-person running commentary, stage directions, or instructor imperatives (`Notice...`, `Verify...`, `Check...`, `Inspect...`, `Scan down...`, `Point out...`, `Walk learners...`, `Ask the room...`, `SAY:`, `SHOW:`, `ASK:`).
-  - **Google Slides plain-text rule:** Use **zero Markdown backticks (`)** and **zero `**` bold markers** inside `mod1_notes.py`–`mod7_notes.py` speaker notes.
-  - **Notebooks (`speaker_notes_lib/`):** Preserve existing quick-reference tables, output readings, diagram guides, and room checks intact below the 4-paragraph spoken script, and keep `CrestPay` Practice coaching notes spoiler-free.
+  - Target `180–280` words (`>= 1,180` characters per slide; `188–401` words / `1,480–3,340` chars per notebook spoken script). Dense Python-expression slides (such as `Mod 2 S47`) must never dip below `150` words and `>= 1,180` chars.
+  - **NEVER** include third-person running commentary (`ROOM CHECK & BUG RESCUE`, `Visual & Diagram Reading Guide`, `Console Output Interpretation` prose), stage directions, or instructor imperatives (`Read`, `Study`, `Compare`, `Start`, `Walk`, `Look`, `Watch`, `Scan`, `Notice`, `Verify`, `Check`, `Inspect`, `Observe`, `Examine`, `Review`, `Stepping`, `Visualizing`, `Trace`, `Remember`, `Keep`, `Consider`, `Ask`, `Tell`, `Point out`, `Remind`, `Have learners`, `Be careful`, `Do not`, `Don't`, `Think carefully`, `Compute`, `SAY:`, `SHOW:`, `ASK:` -> `0` hits required on `clean_speaker_notes_lib.UNIFIED_CUE`).
+  - **Google Slides plain-text rule:** Use **zero Markdown backticks (`)** and **zero `**` bold markers** inside `mod1_notes.py`–`mod7_notes.py` speaker notes, and maintain `Mod1–Mod7_Slides_Speaker_Notes.docx` print companions pairing each read-aloud script with its 3-column Key Metrics & Chosen-vs-Alternatives table.
+  - **Notebooks (`speaker_notes_lib/`):** Preserve structured 3-column Statement tables cleanly below the 4-paragraph spoken script with executed outputs folded into the final `Executed Output Summary` / `Expected Sanity Target` row, and keep `CrestPay` Practice coaching notes spoiler-free.
 - **Cross-Slide "Why This vs. Rejected Alternatives" Narrative:**
   - Never limit algorithm or metric justifications to a single overview slide (like Slide 2). Across **all relevant slides and 4-paragraph speaker notes**, explain both **why** the chosen model/metric fits the P&L or regulatory mandate AND **why competing metrics/methods fail or mislead** (e.g., `RMSE` + `WAPE` vs. `MAE`/`R²`-only/`MAPE`; `ROC-AUC` + cost cutoff vs. `Accuracy`; `Silhouette + Knee + ARI + PSI` vs. raw `Inertia`/`argmax(Silhouette)` at `K=2`).
 - **Interactive Communication Preference:**
   - When responding to the user in collaborative sessions, **first provide a clean rephrased version of their message** (to support their written communication polish), then brainstorm or present results concisely.
 - **Keep Existing IDs & Counts Intact:**
   - Preserve `50` slides per presentation (`Mod1_50Slides`..`Mod7_50Slides`) and exact cell counts/indices across all `28` notebooks.
-  - Always update Drive files in place (`sync_notes_to_drive.py`, `sync_all_drive_deliverables.py`, `upload_handoff_to_drive.py`) and Google Slides in place (`gslides mutate raw-batch`) using the canonical IDs in `AGENT_HANDOFF_CONTEXT.md`.
+  - Always update Drive files in place (`sync_notes_to_drive.py`, `sync_slide_notes_docx_to_drive.py`, `sync_all_drive_deliverables.py`, `upload_handoff_to_drive.py`) and Google Slides in place (`gslides mutate raw-batch`) using the canonical IDs in `AGENT_HANDOFF_CONTEXT.md`.
 
 ### 3. Mandatory Verification, Dual-Sync & Context Upload (Every Session / Conversation)
 Whenever ANY file, metric, slide, chart, or script changes—AND **at the close of every conversation**—you MUST complete ALL of the following before finishing:
-1. **Slides (`Mod1`–`Mod7`):** Update live Google Slides (`update_gslides_final.py`) → refresh `gslides_cache/Mod1..7.json` → re-export all `.pptx` & `.pdf` decks (`export_all_7_decks.py`).
-2. **Notebooks & Word Manuals:** Run `build_notebook_speaker_notes.py` + `sync_notes_to_drive.py` (for `.ipynb` + `8` Speaker Notes `.docx`), `sync_all_drive_deliverables.py` (for remaining `.docx` / LMS / `00_START_HERE_Program_Roadmap` Google Doc via `build_start_here_batch.py`).
+1. **Slides (`Mod1`–`Mod7`):** Update live Google Slides (`update_gslides_final.py` / `polish_slide_notes_zero_commentary.py`) → refresh `gslides_cache/Mod1..7.json` → re-export `.pptx` & `.pdf` decks (`export_all_7_decks.py`) → rebuild & sync `Mod1–Mod7_Slides_Speaker_Notes.docx` (`build_slide_speaker_notes_docx.py` + `sync_slide_notes_docx_to_drive.py`).
+2. **Notebooks & Word Manuals:** Run `build_notebook_speaker_notes.py` + `sync_notes_to_drive.py` (for `.ipynb` + `8` Notebook Speaker Notes `.docx`), `sync_all_drive_deliverables.py` (for remaining `.docx` / LMS / `00_START_HERE_Program_Roadmap` Google Doc via `build_start_here_batch.py`).
 3. **Upload Updated Conversation Context (`AGENT_HANDOFF_CONTEXT.md` + `NEXT_AGENT_PROMPT.md`):** Update `_Build_Toolkit_And_Agent_Handoff/AGENT_HANDOFF_CONTEXT.md` and `NEXT_AGENT_PROMPT.md` with the latest architectural decisions, verified sync state, user preferences, and open/next steps, and copy them into `/home/antigravity/work/`.
 4. **Visual Check & Mandatory Audits (`0` errors required):**
    - Render modified slides/Word pages (`pdftoppm` / `libreoffice --headless --convert-to pdf`) and inspect PNGs visually for layout/overflow.
@@ -48,7 +48,7 @@ Whenever ANY file, metric, slide, chart, or script changes—AND **at the close 
    - Run `git add -A && git commit && git push origin main` on GitHub (`nag9s/NovaPay-x-Apex-National-Bank-Analytics-Program`).
 
 ### 4. Current User Task / Snapshot To Pick Up From
-Read Section 5 of `_Build_Toolkit_And_Agent_Handoff/AGENT_HANDOFF_CONTEXT.md` first: all `7` decks (`Mod1_50Slides`–`Mod7_50Slides`, `334/350` slides carrying comparative chosen-vs-rejected rationales across visual callouts, Slide 2 mandate cards, tables, and 4-paragraph speaker notes), `14` `.pptx`/`.pdf` exports, `28` notebooks, and aligned Coursebook/Textbooks/Binder `.docx` manuals (§7.3, §3.6, §1.7, §2.10, and Instructor Binder §3) are **100% synced across Google Slides, Google Drive, and GitHub with `0` audit errors**. Begin any new enhancement directly from this reconciled baseline.
+Read Section 5 of `_Build_Toolkit_And_Agent_Handoff/AGENT_HANDOFF_CONTEXT.md` first: all `500` speaker notes (`350` slides + `150` notebook drawers) now follow the **Zero-Commentary Read-Aloud + Reference Tables** standard (`0` `UNIFIED_CUE` hits), backed by `8` `*Notebook_Speaker_Notes.docx` guides, `7` new `Mod1–Mod7_Slides_Speaker_Notes.docx` print companions (`30` total `.docx`), `14` `.pptx`/`.pdf` exports, `28` notebooks, and aligned Coursebook/Textbooks/Binder manuals (§7.3, §3.6, §1.7, §2.10, Instructor Binder §3) **100% synced across Google Slides, Google Drive, and GitHub with `0` audit errors**. Begin any new enhancement directly from this reconciled baseline.
 <INSERT USER'S LATEST REQUEST HERE>
 ```
 
