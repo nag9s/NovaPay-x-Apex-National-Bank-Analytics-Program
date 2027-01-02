@@ -26,6 +26,7 @@
 | `07_Mod7_Cardholder_Segmentation` | `17tdcimCW8Rj4rIZl1vyZzXXqqxQtJ5TS` | Module 7 Pre-Read + Main NB07, `Mod7_50Slides`, Playbook, NB Notes `.docx` |
 | `08_Certification_And_Capstone` | `1oZPYKr4pu4NNpzDykPVR84rq9oUcnLb2` | `29Q_Certification_Bank.docx`, `_LMS.xlsx`, `_LMS.csv`, `Mod7_Capstone_Brief_Rubric.docx` |
 | `09_Practice_And_Solutions_CrestPay` | `1vd3INMYPIBbbtwqHNgQV-sobQbluSjqV` | Standalone B2B CrestPay × Horizon (`09_Practice_And_Solutions_CrestPay/Practice_Notebooks/` + `09_Practice_And_Solutions_CrestPay/Solutions_Notebooks/` + `CrestPay_Notebooks_Speaker_Notes.docx`) |
+| `_Build_Toolkit_And_Agent_Handoff` | `1OpE7e7G8Tg_4wz9JtxHjbOxsxCz-ttGG` | Full Python source generator project, charts, audit & sync suites (`README.md` `1aE7F8Q4gZCX-ilr8O6DB7fh9LYNz3rUq`, `AGENT_HANDOFF_CONTEXT.md` `19hsI7vL7Qb0dKdOFbmVnM3V6CUdoq_9k`, `NEXT_AGENT_PROMPT.md` `11223GXP08h2e-ztS-8OsDBN4jiSpkCSF`, `_Build_Toolkit_And_Agent_Handoff.zip` `1-dS_lD8GRbcHaO0hUiejNPlQRtjWpoR-`) |
 
 ### Google Slides Presentation IDs (`7 × 50` Slides)
 
@@ -98,10 +99,22 @@ cp -r /home/antigravity/nag9s/NovaPay-x-Apex-National-Bank-Analytics-Program/_Bu
 
 ---
 
-## 4. Non-Negotiable Quality Standards for Future Edits
+## 4. Non-Negotiable Quality Standards & Going-Forward Sync Protocol
 
-1. **Speaker Notes = Pure Verbatim Read-Aloud Speech (NO Commentary):** Never write stage directions or instructor imperatives (`"Point out..."`, `"Verify..."`, `"Notice..."`, `"Check..."`, `"Inspect..."`, `"Scan down..."`, `"Ask the room..."`, `"SAY:/SHOW:/ASK:"`). Every note must read directly as a Principal Data Scientist speaking naturally to participants, with `>= 4` paragraphs. In Google Slides speaker notes, use **zero raw Markdown backticks** (`` ` ``) and **zero `**`** markers.
+1. **Uniform Speaker Notes Standard Across ALL `500` Notes (`350` Slides + `150` Notebook Scripts):**
+   - Applies uniformly to **every single slide (`50 / 50` per deck across `Mod1`–`Mod7`, covering both Core `1–35` AND Buffer `36–50`)** and **every single code cell (`150 / 150` across all `28` notebooks)**.
+   - **Voice & Style:** Crisp **Solution Architect / Principal Data Scientist** first-person verbatim read-aloud prose (`"We calculate..."`, `"On Apex National Bank's portfolio..."`). Never write third-person running commentary, stage directions, or instructor imperatives (`"Point out..."`, `"Verify..."`, `"Notice..."`, `"Check..."`, `"Inspect..."`, `"Scan down..."`, `"Ask the room..."`, `"SAY:/SHOW:/ASK:"`).
+   - **Verified Structure & Length Benchmarks:** Strictly **`4` `\n\n`-separated paragraphs** across all `500 / 500` entries:
+     - **Slides (`350` total):** `152–292` words (avg **`202.4` words**), `1,181–1,943` chars per slide (`347 / 350` slides are `181–292` words; the remaining `3` code-dense slides carry compact Python syntax expressions `>= 1,457` chars while exceeding `>= 150` words). Enforce hard validation floor of `>= 4` paragraphs, `>= 150` words, and `>= 1,180` chars. Use **zero raw Markdown backticks** (`` ` ``) and **zero `**`** markers in Google Slides notes.
+     - **Notebooks (`150` total across `28` `.ipynb` + `8` Word manuals):** `189–401` words (avg **`269.0` words**), `1,480–3,340` chars per spoken script, paired with intact quick-reference Statement tables, Output/Visual guides, and Room Checks.
 2. **Case Study Continuity & Layout Discipline:** Keep each module deck at exactly **`50` slides** (`Mod*_50Slides`), preserve `CASE STUDY • ...` eyebrows and `Slide 2` `CASE STUDY ROUTE` banners, and visually inspect LibreOffice/PDF PNG renders whenever modifying tables, charts, or slide text.
 3. **Protect Practice Notebooks:** Never reveal solution code or verbatim `# TODO` answers inside `09_Practice_And_Solutions_CrestPay/Practice_Notebooks/` or its Practice coaching notes (`"is_practice": True`).
 4. **Never Store Credentials:** Keep API tokens and OAuth files strictly outside Git and Drive (`final_end_to_end_audit.py` + secret regex scans must return `0` hits).
-5. **Preserve Google Drive File IDs:** Always update existing Drive files in place (`gdrive mutate update <FILE_ID>`) and update live Google Slides in place (`gslides mutate raw-batch <PRES_ID>`) so all `00_START_HERE_Program_Roadmap.md` / `README.md` / Colab links remain unbroken.
+5. **Mandatory Going-Forward Dual-Sync Protocol (Every Task):**
+   - Preserve every Drive & Google Slides ID via in-place updates (`gdrive mutate update <FILE_ID>`, `gslides mutate raw-batch <PRES_ID>`).
+   - After ANY edit to slides, notebooks, Word guides, or source scripts, **always sync all mirrors before finishing**:
+     1. **Slides:** Update Google Slides (`update_gslides_final.py`) → refresh `gslides_cache/Mod1..7.json` → re-export `.pptx` & `.pdf` (`export_all_7_decks.py`).
+     2. **Notebooks & Word Docs:** Run `build_notebook_speaker_notes.py` + `sync_notes_to_drive.py` and `sync_all_drive_deliverables.py` (plus `build_start_here_batch.py` + `gdocs mutate batch` for Roadmap Doc `1sNOS0H45TGHXhwbZElRAujF1CdiamE_hNla1vgkTqj0`).
+     3. **Build Toolkit:** Copy changed scripts/docs into `_Build_Toolkit_And_Agent_Handoff/` and sync Drive folder `1OpE7e7G8Tg_4wz9JtxHjbOxsxCz-ttGG` cleanly via `upload_handoff_to_drive.py`.
+     4. **Audits & Git Push:** Pass `final_end_to_end_audit.py` + `validate_repo_links.py` (`0` errors) and push cleanly to `origin/main`.
+

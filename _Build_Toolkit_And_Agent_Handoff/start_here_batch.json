@@ -581,6 +581,82 @@
       [
         [
           {
+            "text": "_Build_Toolkit_And_Agent_Handoff",
+            "url": "https://drive.google.com/drive/folders/1OpE7e7G8Tg_4wz9JtxHjbOxsxCz-ttGG",
+            "text_color": "#1A73E8",
+            "bold": true,
+            "italic": false,
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ],
+        [
+          {
+            "text": "Developers / AI Agents",
+            "bold": false,
+            "italic": false,
+            "text_color": "#202124",
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ],
+        [
+          {
+            "text": "AGENT_HANDOFF_CONTEXT.md",
+            "url": "https://drive.google.com/file/d/19hsI7vL7Qb0dKdOFbmVnM3V6CUdoq_9k/view",
+            "text_color": "#1A73E8",
+            "bold": false,
+            "italic": false,
+            "font_family": "Roboto",
+            "font_size": 8.5
+          },
+          {
+            "text": ", ",
+            "bold": false,
+            "italic": false,
+            "text_color": "#202124",
+            "font_family": "Roboto",
+            "font_size": 8.5
+          },
+          {
+            "text": "NEXT_AGENT_PROMPT.md",
+            "url": "https://drive.google.com/file/d/11223GXP08h2e-ztS-8OsDBN4jiSpkCSF/view",
+            "text_color": "#1A73E8",
+            "bold": false,
+            "italic": false,
+            "font_family": "Roboto",
+            "font_size": 8.5
+          },
+          {
+            "text": ", and ",
+            "bold": false,
+            "italic": false,
+            "text_color": "#202124",
+            "font_family": "Roboto",
+            "font_size": 8.5
+          },
+          {
+            "text": "Source Bundle ZIP",
+            "url": "https://drive.google.com/file/d/1-dS_lD8GRbcHaO0hUiejNPlQRtjWpoR-/view",
+            "text_color": "#1A73E8",
+            "bold": false,
+            "italic": false,
+            "font_family": "Roboto",
+            "font_size": 8.5
+          },
+          {
+            "text": " for seamless agent takeover.",
+            "bold": false,
+            "italic": false,
+            "text_color": "#202124",
+            "font_family": "Roboto",
+            "font_size": 8.5
+          }
+        ]
+      ],
+      [
+        [
+          {
             "text": "Archive (Superseded) & _Archive_Deprecated",
             "bold": true,
             "italic": false,
