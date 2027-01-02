@@ -27,20 +27,28 @@ You are taking over maintenance and continued enhancement of the turnkey 16-hour
   - **NEVER** include third-person running commentary, stage directions, or instructor imperatives (`Notice...`, `Verify...`, `Check...`, `Inspect...`, `Scan down...`, `Point out...`, `Walk learners...`, `Ask the room...`, `SAY:`, `SHOW:`, `ASK:`).
   - **Google Slides plain-text rule:** Use **zero Markdown backticks (`)** and **zero `**` bold markers** inside `mod1_notes.py`–`mod7_notes.py` speaker notes.
   - **Notebooks (`speaker_notes_lib/`):** Preserve existing quick-reference tables, output readings, diagram guides, and room checks intact below the 4-paragraph spoken script, and keep `CrestPay` Practice coaching notes spoiler-free.
+- **Cross-Slide "Why This vs. Rejected Alternatives" Narrative:**
+  - Never limit algorithm or metric justifications to a single overview slide (like Slide 2). Across **all relevant slides and 4-paragraph speaker notes**, explain both **why** the chosen model/metric fits the P&L or regulatory mandate AND **why competing metrics/methods fail or mislead** (e.g., `RMSE` + `WAPE` vs. `MAE`/`R²`-only/`MAPE`; `ROC-AUC` + cost cutoff vs. `Accuracy`; `Silhouette + Knee + ARI + PSI` vs. raw `Inertia`/`argmax(Silhouette)` at `K=2`).
+- **Interactive Communication Preference:**
+  - When responding to the user in collaborative sessions, **first provide a clean rephrased version of their message** (to support their written communication polish), then brainstorm or present results concisely.
 - **Keep Existing IDs & Counts Intact:**
   - Preserve `50` slides per presentation (`Mod1_50Slides`..`Mod7_50Slides`) and exact cell counts/indices across all `28` notebooks.
   - Always update Drive files in place (`sync_notes_to_drive.py`, `sync_all_drive_deliverables.py`, `upload_handoff_to_drive.py`) and Google Slides in place (`gslides mutate raw-batch`) using the canonical IDs in `AGENT_HANDOFF_CONTEXT.md`.
 
-### 3. Mandatory Verification & Dual-Sync Going Forward (Every Edit)
-Whenever ANY file, metric, slide, chart, or script changes, **you MUST synchronize ALL mirrors in the same task**:
+### 3. Mandatory Verification, Dual-Sync & Context Upload (Every Session / Conversation)
+Whenever ANY file, metric, slide, chart, or script changes—AND **at the close of every conversation**—you MUST complete ALL of the following before finishing:
 1. **Slides (`Mod1`–`Mod7`):** Update live Google Slides (`update_gslides_final.py`) → refresh `gslides_cache/Mod1..7.json` → re-export all `.pptx` & `.pdf` decks (`export_all_7_decks.py`).
 2. **Notebooks & Word Manuals:** Run `build_notebook_speaker_notes.py` + `sync_notes_to_drive.py` (for `.ipynb` + `8` Speaker Notes `.docx`), `sync_all_drive_deliverables.py` (for remaining `.docx` / LMS / `00_START_HERE_Program_Roadmap` Google Doc via `build_start_here_batch.py`).
-3. **Visual Check & Mandatory Audits (`0` errors required):**
+3. **Upload Updated Conversation Context (`AGENT_HANDOFF_CONTEXT.md` + `NEXT_AGENT_PROMPT.md`):** Update `_Build_Toolkit_And_Agent_Handoff/AGENT_HANDOFF_CONTEXT.md` and `NEXT_AGENT_PROMPT.md` with the latest architectural decisions, verified sync state, user preferences, and open/next steps, and copy them into `/home/antigravity/work/`.
+4. **Visual Check & Mandatory Audits (`0` errors required):**
    - Render modified slides/Word pages (`pdftoppm` / `libreoffice --headless --convert-to pdf`) and inspect PNGs visually for layout/overflow.
    - Run `/home/antigravity/.venv/bin/python /home/antigravity/work/final_end_to_end_audit.py` and `/home/antigravity/.venv/bin/python /home/antigravity/work/validate_repo_links.py`.
-4. **Toolkit & Dual Cloud Sync (`GitHub` + `Google Drive`):**
-   - Copy updated scripts/charts/docs into `_Build_Toolkit_And_Agent_Handoff/`, update Google Drive folder `1OpE7e7G8Tg_4wz9JtxHjbOxsxCz-ttGG` cleanly via `upload_handoff_to_drive.py`, and run `git add -A && git commit && git push origin main` on GitHub (`nag9s/NovaPay-x-Apex-National-Bank-Analytics-Program`).
+5. **Dual Cloud Push (`Google Drive` + `GitHub`):**
+   - Update Google Drive folder `1OpE7e7G8Tg_4wz9JtxHjbOxsxCz-ttGG` in place via `/home/antigravity/.venv/bin/python -u /home/antigravity/work/upload_handoff_to_drive.py` (syncs `README.md`, `AGENT_HANDOFF_CONTEXT.md`, `NEXT_AGENT_PROMPT.md`, and `_Build_Toolkit_And_Agent_Handoff.zip`).
+   - Run `git add -A && git commit && git push origin main` on GitHub (`nag9s/NovaPay-x-Apex-National-Bank-Analytics-Program`).
 
-### 4. Current User Task To Execute Now
-<INSERT YOUR SPECIFIC NEW REQUEST OR NEXT FEATURE HERE>
+### 4. Current User Task / Snapshot To Pick Up From
+Read Section 5 of `_Build_Toolkit_And_Agent_Handoff/AGENT_HANDOFF_CONTEXT.md` first: all existing `Mod1`–`Mod7` decks (`50` slides each), `28` notebooks, and `.docx` manuals are synced with `0` audit errors, and the active design thread is upgrading **all relevant slides** (beyond Slide 2 alone, starting in Module 1 and optionally across `Mod1`–`Mod7`) to weave a richer **"Why This Model/Metric vs. Rejected Alternatives"** narrative across both visuals and 4-paragraph speaker notes.
+<INSERT USER'S LATEST CONFIRMATION OR NEW REQUEST HERE>
 ```
+
